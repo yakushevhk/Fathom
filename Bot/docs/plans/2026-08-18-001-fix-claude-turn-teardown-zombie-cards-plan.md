@@ -5,6 +5,10 @@ execution: code
 product_contract_source: ce-plan-bootstrap
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # fix: Kill the child process and drop late asks on Claude turn teardown
 
 **Origin issue:** [milind-soni/Parallel#211](https://github.com/milind-soni/Parallel/issues/211) — "Turn teardown discards the permission broker without ensuring child CLI/MCP exit — late approval requests become dead 'zombie' cards"

@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Independent threads and sidebar
 
 Launch the real renderer and server with only an offline provider and a

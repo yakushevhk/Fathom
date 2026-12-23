@@ -3,6 +3,10 @@ name: fathom-whitepaper
 description: Standards, specifications, and data formatting for the Fathom Technical Whitepaper and Investor Pitch Deck. Use when updating pitch/pitch_deck.html, whitepaper/*.html, benchmarks, or founder credentials.
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Technical Whitepaper & Investor Pitch Deck Standards
 
 Guidelines for maintaining investor presentation materials, formal engineering specifications, and accreditation compliance.

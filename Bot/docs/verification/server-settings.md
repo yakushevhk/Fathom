@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Server provider sign-in and custom domain
 
 Use an isolated fixture only. Never change the running user's provider account,

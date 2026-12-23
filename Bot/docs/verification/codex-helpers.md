@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Codex helper event isolation
 
 The app-server streams events from both the requested parent and native helper

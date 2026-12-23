@@ -3,6 +3,10 @@ name: fathom-core
 description: Core architecture, Rust workspace crates, tool registry, agent runtime, memory, and execution invariants for Fathom. Use when working on crates/ (core, agent, tools, server, memory, persistence, governance, supervisor) or main.rs.
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Fathom Core Architecture & Engineering Standards
 
 Fathom is a compiled native Rust multi-agent autonomous workforce platform designed for zero-overhead, sovereign, on-premise execution.

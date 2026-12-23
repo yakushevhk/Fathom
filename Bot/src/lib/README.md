@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Frontend Core Libraries (`src/lib/`)
 
 ## 1. Directory Purpose & Scope

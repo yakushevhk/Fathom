@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Bot concurrency: fan-out membership, serialized turns, queued wakes
 
 Status: decision record (Sep 2, 2026). Scopes the "parallel runtime" part of

@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Provider images, authentication and thread approvals
 
 Every command below uses a disposable home. No real account, API key,

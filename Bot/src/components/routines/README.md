@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Automated Routines & Scheduled Tasks
 
 The `routines` directory contains the frontend user interface for creating, viewing, scheduling, and monitoring recurring automated workflows, cron triggers, webhook dispatches, and background bot tasks within Parallel.

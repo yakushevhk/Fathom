@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Learned-skill approval lifecycle
 
 Run the existing disposable Electron/server harness with its skill UI recipe:

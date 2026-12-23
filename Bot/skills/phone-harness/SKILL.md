@@ -3,6 +3,10 @@ name: phone-harness
 description: "Control, inspect, test, or automate a physical Android phone connected to Parallel over authorized USB debugging. Use for explicit Android, USB phone, ADB, mobile-app, tapping, typing, swiping, scrolling, screenshot, or phone-screen requests."
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Phone Harness
 
 Use the `phone` tools for every requested Android action. Never replace them

@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Live browser and profiles
 
 Use installed native engine and Chrome binaries explicitly; the fixture never

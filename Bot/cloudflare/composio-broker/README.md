@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Parallel connected-apps broker
 
 This Worker keeps the shared Composio project key out of desktop builds. Each

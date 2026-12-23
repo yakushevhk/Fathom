@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Codex account switching
 
 Reviewed on main `7f0c9304` plus PR #1007. All account data and executables

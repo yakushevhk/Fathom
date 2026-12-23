@@ -3,6 +3,10 @@ name: create-verification-skill
 description: "Create one reviewed skill that teaches a bot how to launch, drive, and verify a specific app or project. Use only when the user explicitly asks for a verification skill."
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Create a verification skill
 
 Create one compact, project-specific `SKILL.md` through Parallel's normal

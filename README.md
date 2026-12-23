@@ -1,7 +1,22 @@
 # [ARCHIVE] Fathom → O [Oxygen] Agent
 
 > [!WARNING]
-> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**. This repository is retained only as a historical reference.
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**. This repository is retained only as a historical reference.
+
+## Archive Status
+
+| Item | Archived status |
+|---|---|
+| **Lifecycle** | Development is frozen and the project is suspended indefinitely. |
+| **Current name** | **O [Oxygen] Agent** — Fathom is the former project name. |
+| **Repository purpose** | Historical reference, source snapshot, and migration reference only. |
+| **Maintenance** | No active feature development, compatibility guarantees, routine dependency maintenance, or security maintenance. |
+| **Production use** | Not recommended. Treat every binary, deployment guide, API, integration, and frontend in this repository as legacy material. |
+| **Documentation** | The documentation describes the final archived state and may no longer reflect external services, provider APIs, pricing, or operational requirements. |
+| **Credentials** | Service keys found in the working tree have been masked with asterisks. Rotate any credentials that were ever committed, distributed, or deployed before relying on this snapshot. |
+| **Future work** | New work should happen under the **O [Oxygen] Agent** name rather than in this archived Fathom codebase. |
+
+The rest of this README is preserved as archival documentation for the suspended Fathom implementation.
 
 <p align="center">
   <img src="assets/fathom.png" alt="Fathom Logo" width="75%">

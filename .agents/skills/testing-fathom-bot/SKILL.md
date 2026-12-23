@@ -3,6 +3,10 @@ name: testing-fathom-bot
 description: How to run and end-to-end test the Fathom Bot beta GPUI desktop app + standalone harness (Bot/beta) on a headless/no-GPU VM, including the nested wlroots/cage workaround, its repaint/input quirks, and the REST fallback via the embedded 127.0.0.1:8799 API.
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Testing the Fathom Bot beta (Bot/beta)
 
 Binaries: `Bot/beta/target/debug/fathombot` (GPUI app, embeds harness in-process on 127.0.0.1:8799) and `fathombot-harness` (standalone axum REST+SSE server, same API). Build once: `cd Bot/beta && cargo build`.

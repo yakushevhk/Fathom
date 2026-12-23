@@ -1,3 +1,4 @@
+// ARCHIVE: project frozen/suspended and renamed to O [Oxygen] Agent; no longer current.
 import { ComputerServer } from "./server.js";
 
 const server = new ComputerServer();

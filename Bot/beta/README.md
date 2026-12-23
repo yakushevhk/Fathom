@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Fathom (Bot/beta)
 
 A full pure-Rust + [GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui)

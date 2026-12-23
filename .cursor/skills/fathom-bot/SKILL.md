@@ -3,6 +3,10 @@ name: fathom-bot
 description: Architecture, component hierarchy, IPC, and state management for Fathom Bot desktop client and harness server in Bot/. Use when modifying Bot/ components, server, settings dialogs, live events, or Electron integration.
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Fathom Bot Client & Desktop Harness
 
 Fathom Bot is the local-first desktop application and team conversational surface for interacting with sovereign autonomous coworkers.

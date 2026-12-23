@@ -3,6 +3,10 @@ name: fathom-memory
 description: Architecture, storage engine, and query patterns for Fathom's long-term semantic memory and knowledge graph in crates/memory. Use when implementing memory tools, entity graph extraction, HNSW indexing, or secret scrubbing.
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Long-Term Semantic Memory & Entity Graph (`crates/memory`)
 
 Fathom features an in-process, privacy-preserving semantic memory subsystem combining relational storage, vector similarity, and entity relationship graphs.

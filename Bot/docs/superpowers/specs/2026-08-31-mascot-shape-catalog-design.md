@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Mascot shape catalog
 
 > **Naming note (2026-09-01):** the code vocabulary for this feature is `body`, not

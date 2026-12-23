@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Frontend Custom Hooks (`src/hooks/`)
 
 ## 1. Directory Purpose & Scope

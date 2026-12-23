@@ -1,3 +1,4 @@
+// ARCHIVE: project frozen/suspended and renamed to O [Oxygen] Agent; no longer current.
 import { useEffect, useState } from 'react'
 import { Sidebar } from './components/Sidebar'
 import { Conversation } from './components/Conversation'

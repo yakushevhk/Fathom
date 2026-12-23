@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Companion Sidecar
 
 The Companion sidecar is a lightweight, zero-dependency Node.js bridge daemon that allows mobile devices (iOS companion client) to securely interact with a local Parallel harness over LAN, Tailscale MagicDNS, or hosted HTTPS relays without exposing raw, unauthenticated local APIs to the network.

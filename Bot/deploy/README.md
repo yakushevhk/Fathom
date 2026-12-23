@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Deployment & Orchestration
 
 This directory contains containerization, reverse proxying, and deployment manifests for self-hosting Parallel (formerly Parallel / OMB) across Docker, rootless Podman, and bare-metal/edge setups.

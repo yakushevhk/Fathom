@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Chat UI, driven headlessly
 
 The `ui` group of `control-omb` drives the real React renderer — the same

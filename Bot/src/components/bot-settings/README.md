@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Bot Settings Component Suite
 
 The `bot-settings` directory contains the modular tabbed configuration dialog for customizing AI bot personas, model providers, execution environments, autonomy permissions, tool integrations, and persistent memories within Parallel.

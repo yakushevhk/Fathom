@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Group and Goal Local VM routing
 
 Related: #430. This change gives a room member its configured Local VM; it does

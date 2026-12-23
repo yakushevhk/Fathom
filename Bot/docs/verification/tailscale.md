@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Tailscale standalone CLI discovery
 
 The macOS app executable chooses GUI or CLI mode from its environment.

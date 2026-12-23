@@ -1,5 +1,5 @@
 > [!WARNING]
-> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
 
 # Governed Computer Architecture
 

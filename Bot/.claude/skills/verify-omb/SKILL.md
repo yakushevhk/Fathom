@@ -3,6 +3,10 @@ name: verify-omb
 description: "Verify Parallel server and conversation changes against an isolated fake-engine instance before claiming they work."
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Verify Parallel
 
 Follow the canonical instructions in `docs/verification/README.md`. Use its

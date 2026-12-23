@@ -1,3 +1,4 @@
+// ARCHIVE: project frozen/suspended and renamed to O [Oxygen] Agent; no longer current.
 import type { Metadata } from 'next'
 import './globals.css'
 import { SessionsProvider } from '@/hooks/useSessions'

@@ -3,6 +3,10 @@ name: windows-release
 description: Build and verify the Windows desktop build (NSIS installer + latest.yml) for the canonical Parallel release and its legacy updater mirror. Use when cutting a release, shipping a new version to Windows users, or when a Windows user reports they are stuck on an old version. Windows only — does not cover the macOS dmg/notarization flow.
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Windows release
 
 Ships `Parallel-<version>-setup.exe` and its update feed to

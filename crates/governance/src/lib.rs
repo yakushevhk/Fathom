@@ -1,3 +1,4 @@
+// ARCHIVE: project frozen/suspended and renamed to O [Oxygen] Agent; no longer current.
 //! Policy enforcement and audit primitives for governed computer actions.
 //!
 //! This crate intentionally has no persistence dependency.  Audit events are

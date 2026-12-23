@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Engine library: onboarding and Settings
 
 Use the actual renderer with sample engine statuses and a disposable server:

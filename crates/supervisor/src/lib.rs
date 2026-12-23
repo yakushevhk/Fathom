@@ -1,3 +1,4 @@
+// ARCHIVE: project frozen/suspended and renamed to O [Oxygen] Agent; no longer current.
 //! Docker-backed lifecycle supervisor for per-agent computer environments.
 //!
 //! The Docker client is intentionally private to this crate: callers can only

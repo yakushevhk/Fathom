@@ -3,6 +3,10 @@ name: fathom-security
 description: Enterprise security guidelines, on-premise sovereignty, air-gapped guarantees, sandboxing, and compliance with Uzbekistan Law #ZRU-547. Use when auditing security, adding tools, configuring servers, or implementing policy controls.
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Enterprise Security, Sovereignty & Compliance
 
 Fathom is built for zero-trust enterprise and government deployments requiring strict isolation and regulatory compliance.

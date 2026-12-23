@@ -8,6 +8,10 @@ execution: code
 product_contract_source: ce-plan-bootstrap
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Fix Windows pipe-name collision in permission broker tests
 
 ## Goal Capsule

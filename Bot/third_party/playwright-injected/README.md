@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # playwright-injected
 
 Vendored, unmodified sources from [Microsoft Playwright](https://github.com/microsoft/playwright)

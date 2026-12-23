@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # New-user onboarding
 
 Status: built on `feat/onboarding`. This is the as-built design; the

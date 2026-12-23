@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Thread-aware bots
 
 A PM bot should be able to tell a QA bot "open a thread for each pull request

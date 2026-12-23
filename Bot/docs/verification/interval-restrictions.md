@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Interval restrictions
 
 Reviewed against main `7f0c9304` on 2026-09-09. Use the disposable server

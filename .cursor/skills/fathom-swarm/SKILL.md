@@ -3,6 +3,10 @@ name: fathom-swarm
 description: Multi-agent coordination, Tokio JoinSet DAG execution trees, hierarchical delegation, and steering in crates/agent. Use when implementing agent roles, coordinator logic, doom-loop protection, compaction, or subagent trees.
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Multi-Agent Swarm Orchestration & DAG Runtime (`crates/agent`)
 
 Fathom coordinates specialized digital coworkers organized in hierarchical DAG trees with real-time human-in-the-loop steering.

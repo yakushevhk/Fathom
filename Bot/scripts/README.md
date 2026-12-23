@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Engineering & Build Scripts (`scripts/`)
 
 This directory houses development automation, packaging pipelines, CI smoke tests, integration verification rigs, and code generation scripts.

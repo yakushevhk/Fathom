@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 <!--
 Please read CONTRIBUTING.md first — it's short. One concern per PR;
 big changes should have an issue agreeing on the approach before code.

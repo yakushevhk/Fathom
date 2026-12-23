@@ -1,3 +1,4 @@
+// ARCHIVE: project frozen/suspended and renamed to O [Oxygen] Agent; no longer current.
 pub mod anthropic;
 pub mod cascade;
 pub mod concurrency;

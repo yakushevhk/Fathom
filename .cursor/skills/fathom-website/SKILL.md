@@ -3,6 +3,10 @@ name: fathom-website
 description: Architecture, routing, bilingual i18n generation, and content conventions for the Fathom marketing website in website/. Use when modifying website pages (.astro), documentation (.mdx), translations, or styles.
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Fathom Marketing Website & Documentation
 
 The website (`website/`) is built with Astro v5/v7 (static output + Vercel serverless functions) with custom post-build bilingual i18n generation.

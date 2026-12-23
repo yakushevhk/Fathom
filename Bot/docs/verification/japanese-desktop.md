@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Japanese glyphs in the managed desktop
 
 Fixes #854. Install checksum-pinned Noto Sans CJK JP Regular and its SIL Open

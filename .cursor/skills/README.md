@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Fathom AI Skills Catalog (`.cursor/skills/`)
 
 This directory contains standardized, public-safe Agent Skills providing authoritative architectural, security, and engineering guidance for AI assistants working in the Fathom repository.

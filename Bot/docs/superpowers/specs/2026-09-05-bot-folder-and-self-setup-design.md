@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Bot instructions, setup by chat, and settings
 
 Feature/design contributed by Omkar Satpute in PR #833. This document records

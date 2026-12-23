@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Podman full-stack acceptance
 
 Use a dedicated rootless Podman user/machine, a new Compose project, a fresh

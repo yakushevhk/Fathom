@@ -3,6 +3,10 @@ name: fathom-mcp
 description: Model Context Protocol (MCP) client, server, and bridge architecture in crates/mcp. Use when integrating external tools via MCP, exposing Fathom tools via mcp-serve, or extending stdio/HTTP transports.
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Model Context Protocol (MCP) Architecture (`crates/mcp`)
 
 Fathom implements full bi-directional support for the Model Context Protocol (MCP), enabling external tool discovery and tool exposure.

@@ -1,5 +1,5 @@
 > [!WARNING]
-> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
 
 > ⚠️ **No affiliation with any cryptocurrency.** Parallel has no token. Any coin using the Parallel, Maus, or SupaMaus name is not created, endorsed, or affiliated with this project or its maintainer. I have received no tokens, payment, or allocation from anyone, and I will not be endorsing any token.
 

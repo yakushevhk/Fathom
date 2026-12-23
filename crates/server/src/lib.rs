@@ -1,3 +1,4 @@
+// ARCHIVE: project frozen/suspended and renamed to O [Oxygen] Agent; no longer current.
 //! HTTP API server for the Fathom agent.
 //!
 //! Exposes a JSON API for creating and monitoring research sessions, plus

@@ -3,6 +3,10 @@ name: testing-fathom-website
 description: How to run and browser-test the Fathom Astro marketing site static build (EN + RU trees) locally.
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** проект заморожен, приостановлен и больше не актуален. Он переименован в **O [Oxygen] Agent**.
+
 # Testing the Fathom marketing website build
 
 ## Serve the static build

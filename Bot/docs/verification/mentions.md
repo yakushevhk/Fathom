@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Mention highlighting
 
 Launch a disposable fake-engine server and the real channel/direct chat views:

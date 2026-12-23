@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Welcome flow and guided tour
 
 Launch the isolated full-app fixture following [Chat UI](chat-ui.md):

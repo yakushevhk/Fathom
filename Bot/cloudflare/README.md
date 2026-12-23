@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Cloudflare Edge Infrastructure (`cloudflare/`)
 
 This directory contains serverless edge workers running on Cloudflare's global network, handling account identity, installation leases, secure remote tunnel brokering, and third-party credential proxies.

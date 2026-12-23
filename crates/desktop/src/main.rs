@@ -1,3 +1,4 @@
+// ARCHIVE: project frozen/suspended and renamed to O [Oxygen] Agent; no longer current.
 //! Fathom Desktop — native GPUI desktop application for autonomous AI coworkers
 //! with 1:1 OpenBot parity.
 

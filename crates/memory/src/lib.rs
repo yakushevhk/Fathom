@@ -1,3 +1,4 @@
+// ARCHIVE: project frozen/suspended and renamed to O [Oxygen] Agent; no longer current.
 //! Long-term semantic memory for the research agent.
 //!
 //! Mem0/Memora-inspired design adapted to the SQLite-first stack:

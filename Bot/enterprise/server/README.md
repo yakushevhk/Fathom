@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Enterprise Server Extension (`enterprise/server/`)
 
 This directory contains the source-available enterprise extension layer for the backend server. It implements offline cryptographic license verification, multi-tenant fleet policies, and enterprise feature gates.

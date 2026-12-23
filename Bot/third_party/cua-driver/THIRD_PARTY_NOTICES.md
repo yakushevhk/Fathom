@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Cua Driver 0.19.3 third-party notices
 
 Parallel redistributes two executables from the official Cua Driver 0.19.3 Linux x64 release: `cua-driver` and `cua-cursor-theme`.

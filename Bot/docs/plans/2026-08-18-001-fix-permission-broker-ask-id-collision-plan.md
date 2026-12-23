@@ -8,6 +8,10 @@ product_contract_source: ce-plan-bootstrap
 created: 2026-08-18
 ---
 
+
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # fix: Reject colliding ask ids in the permission broker
 
 ## Summary

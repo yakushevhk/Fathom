@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 ---
 
 ## Table of Contents
@@ -48,8 +51,6 @@
 
 ---
 
-> [!WARNING]
-> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
 
 ## 1. registry.rs
 

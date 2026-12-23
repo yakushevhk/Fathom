@@ -1,3 +1,4 @@
+// ARCHIVE: project frozen/suspended and renamed to O [Oxygen] Agent; no longer current.
 //! pr-ax — a standalone Rust implementation of the google/ax runtime model
 //! for Fathom: declarative `ax.io/v1alpha1` manifests (Task/Gateway/
 //! Workspace/Model), a single-writer controller over a durable SQLite/WAL

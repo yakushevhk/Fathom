@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Electron Shell Architecture (`electron/`)
 
 This directory contains the Electron main process, preload scripts, native bridges, child process supervisors, and OS integration layers for the desktop distribution.

@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Shared Types and Contracts (`shared/`)
 
 This directory houses cross-cutting TypeScript models, schemas, and utility functions shared between the Node.js / Hono backend (`server/`), the Electron desktop shell (`electron/`), and the React frontend (`src/`).

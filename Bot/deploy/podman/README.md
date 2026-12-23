@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Self-host the full stack with rootless Podman
 
 Run the Parallel server, Caddy, and per-bot Linux desktops with one Podman

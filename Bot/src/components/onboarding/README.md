@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is frozen, suspended, and no longer current. It has been renamed to **O [Oxygen] Agent**.
+
 # Onboarding & First-Run Experience
 
 The `onboarding` directory provides the initial setup flow, feature discovery, provider engine setup, and guided tour walkthroughs for newly initialized or freshly onboarded Parallel workspaces.
