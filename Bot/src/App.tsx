@@ -234,7 +234,7 @@ function Shell() {
   return (
     <div className="flex h-full flex-col">
       <div role="status" className="z-50 shrink-0 border-b border-red-900/40 bg-red-950 px-3 py-1.5 text-center text-[12px] font-semibold tracking-wide text-red-100">
-        ARCHIVE: this project is suspended and has been renamed to O [Oxygen] Agent.
+        ARCHIVE: this project is frozen, suspended, no longer current, and renamed to O [Oxygen] Agent.
       </div>
       {/* fixed-position popup, bottom-left — outside the layout flow */}
       <UpdateBanner />

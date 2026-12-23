@@ -8,8 +8,9 @@ interface Props {
   description?: string;
 }
 
-const { title, description = 'ARCHIVE: Fathom is suspended and has been renamed to O [Oxygen] Agent. This site remains as a historical reference for the self-hosted Rust runtime.' } = Astro.props;
+const { title, description = 'ARCHIVE: Fathom is frozen, suspended, no longer current, and renamed to O [Oxygen] Agent. This site remains as a historical reference for the self-hosted Rust runtime.' } = Astro.props;
 const archivedTitle = title.startsWith('[ARCHIVE]') ? title : `[ARCHIVE] ${title}`;
+const archivedDescription = description.startsWith('ARCHIVE:') ? description : `ARCHIVE: this archived page is frozen, no longer current, and renamed to O [Oxygen] Agent. ${description}`;
 const SITE = 'https://fathom.uz';
 const isRu = Astro.currentLocale === 'ru';
 const rawPath = Astro.url.pathname.replace(/^\/ru(\/|$)/, '$1') || '/';
@@ -25,7 +26,7 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content={description} />
+    <meta name="description" content={archivedDescription} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/favicon.svg" />
     <link rel="manifest" href="/site.webmanifest" />
@@ -37,7 +38,7 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
     <link rel="alternate" hreflang="x-default" href={canonicalEn} />
     <meta name="robots" content="index, follow" />
     <meta property="og:title" content={archivedTitle} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={archivedDescription} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={isRu ? 'ru_RU' : 'en_US'} />
@@ -49,7 +50,7 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
     <meta property="og:image:alt" content="ARCHIVE: Fathom is now O [Oxygen] Agent." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={archivedTitle} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:description" content={archivedDescription} />
     <meta name="twitter:image" content={`${SITE}/og-image.png`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -64,7 +65,7 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
           name: 'O [Oxygen] Agent — archived Fathom project',
           url: SITE,
           logo: `${SITE}/favicon.svg`,
-          description,
+          description: archivedDescription,
           sameAs: [
             'https://github.com/yakushevhk/Fathom',
           ],
@@ -76,14 +77,14 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
           url: SITE,
           publisher: { '@id': `${SITE}/#organization` },
           inLanguage: ['en', 'ru'],
-          description,
+          description: archivedDescription,
         },
         {
           '@type': 'WebPage',
           '@id': `${canonical}#webpage`,
           url: canonical,
           name: archivedTitle,
-          description,
+          description: archivedDescription,
           isPartOf: { '@id': `${SITE}/#website` },
           about: { '@id': `${SITE}/#organization` },
           inLanguage: isRu ? 'ru' : 'en',
@@ -116,7 +117,7 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
     </script>
   </head>
   <body>
-    <div class="archive-banner" role="status" data-i18n="archive.banner">ARCHIVE: This project is suspended and has been renamed to O [Oxygen] Agent.</div>
+    <div class="archive-banner" role="status" data-i18n="archive.banner">ARCHIVE: This project is frozen, suspended, and has been renamed to O [Oxygen] Agent.</div>
     <a class="skip-link" href="#main" data-i18n="nav.skipToContent">Skip to content</a>
     <nav class="topnav" aria-label="Main navigation">
       <div class="container nav-inner">
@@ -125,7 +126,7 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
             <rect width="24" height="24" rx="5" style="fill:var(--grey-900)"/>
             <rect x="6" y="6" width="12" height="12" rx="2" style="fill:var(--grey-50)"/>
           </svg>
-          <span class="brand-name">Fathom</span>
+          <span class="brand-name">O [Oxygen] Agent</span>
         </a>
         <div class="nav-links" id="navbarLinks">
           <!-- Product Dropdown -->
@@ -302,9 +303,9 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
                 <rect width="24" height="24" rx="5" style="fill:var(--grey-900)"/>
                 <rect x="6" y="6" width="12" height="12" rx="2" style="fill:var(--grey-50)"/>
               </svg>
-              <span class="brand-name">Fathom</span>
+              <span class="brand-name">O [Oxygen] Agent</span>
             </a>
-            <p class="footer-desc" data-i18n="footer.desc">Self-hosted autonomous AI workers for research, code, computer use, scheduled operations, durable memory, and governed automation.</p>
+            <p class="footer-desc" data-i18n="footer.desc">ARCHIVE: O [Oxygen] Agent, formerly Fathom, is frozen and retained only as a historical reference.</p>
           </div>
           <div class="foot-cols">
             <span class="c-title" data-i18n="footer.product">Product</span>
@@ -341,13 +342,18 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
           </div>
         </div>
         <div class="footer-bottom">
-          <p data-i18n="footer.rights">© 2026 Fathom — IP Yakushev German Konstantinovich. Tashkent, Uzbekistan.</p>
+          <p data-i18n="footer.rights">© 2026 O [Oxygen] Agent — archived Fathom project. IP Yakushev German Konstantinovich. Tashkent, Uzbekistan.</p>
         </div>
       </div>
     </footer>
 
     <style>
       .archive-banner {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 10000;
         background: #7f1d1d;
         color: #fff;
         padding: 8px var(--container-padding);
@@ -356,6 +362,7 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
         font-size: 12px;
         font-weight: 700;
         letter-spacing: 0.02em;
+        box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.28);
       }
 
       .topnav {
@@ -392,7 +399,7 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
       }
 
       .brand-name {
-        text-transform: lowercase;
+        letter-spacing: -0.02em;
       }
 
       .nav-links {

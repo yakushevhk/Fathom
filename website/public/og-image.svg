@@ -21,17 +21,17 @@
   <!-- logo mark -->
   <rect x="60" y="56" width="56" height="56" rx="12" fill="#181818" stroke="#333" stroke-width="1.5"/>
   <rect x="74" y="70" width="28" height="28" rx="6" fill="#fcfbfa"/>
-  <text x="136" y="93" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="26" font-weight="600" letter-spacing="1" fill="#ececec">fathom</text>
+  <text x="136" y="93" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="26" font-weight="600" letter-spacing="1" fill="#ececec">O [OXYGEN] AGENT</text>
 
   <!-- headline -->
-  <text x="60" y="310" font-family="Inter, Helvetica, Arial, sans-serif" font-size="86" font-weight="650" letter-spacing="-3" fill="#fcfbfa">One worker.</text>
-  <text x="60" y="412" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="92" letter-spacing="-2" fill="#fcfbfa">Every <tspan font-family="Inter, Helvetica, Arial, sans-serif" font-style="normal" font-weight="650" letter-spacing="-3" font-size="86">job done.</tspan></text>
+  <text x="60" y="310" font-family="Inter, Helvetica, Arial, sans-serif" font-size="86" font-weight="650" letter-spacing="-3" fill="#fcfbfa">ARCHIVE.</text>
+  <text x="60" y="412" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="76" letter-spacing="-2" fill="#fcfbfa">O <tspan font-family="Inter, Helvetica, Arial, sans-serif" font-style="normal" font-weight="650" letter-spacing="-3" font-size="72">[Oxygen] Agent.</tspan></text>
 
   <!-- sub -->
-  <text x="60" y="486" font-family="Inter, Helvetica, Arial, sans-serif" font-size="27" fill="#9a9a9f">The universal autonomous AI worker — outreach, research, code, operations.</text>
+  <text x="60" y="486" font-family="Inter, Helvetica, Arial, sans-serif" font-size="27" fill="#9a9a9f">Fathom is frozen, suspended, and retained only as a historical reference.</text>
 
   <!-- bottom mono line -->
   <rect x="60" y="536" width="1080" height="1" fill="#222"/>
-  <text x="60" y="576" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="20" letter-spacing="2" fill="#6a6a6f">SELF-HOSTED · RUST · MEMORY · GOVERNANCE</text>
+  <text x="60" y="576" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="20" letter-spacing="2" fill="#6a6a6f">ARCHIVED · FROZEN · HISTORICAL REFERENCE</text>
   <text x="1140" y="576" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="20" letter-spacing="2" fill="#8fb6cc">fathom.uz</text>
 </svg>

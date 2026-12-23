@@ -157,6 +157,9 @@ function translateHtml(html, lang, langRoot, pageUrl) {
     if (localizedTitle && !localizedTitle.startsWith('[ARCHIVE]')) {
       localizedTitle = `[ARCHIVE] ${localizedTitle}`;
     }
+    if (localizedDesc && !localizedDesc.startsWith('ARCHIVE:')) {
+      localizedDesc = `ARCHIVE: проект заморожен, больше не актуален и переименован в O [Oxygen] Agent. ${localizedDesc}`;
+    }
     if (localizedTitle) {
       titleNode.childNodes = [{ nodeName: '#text', value: localizedTitle }];
     }

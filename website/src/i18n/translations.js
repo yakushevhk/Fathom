@@ -13,8 +13,8 @@ export const translations = {
       "ru": "[ARCHIVE] Fathom — теперь O [Oxygen] Agent",
     },
     "home_desc": {
-      "en": "ARCHIVE: Fathom is suspended and has been renamed to O [Oxygen] Agent. This site remains a historical reference for the autonomous AI worker runtime.",
-      "ru": "ARCHIVE: проект Fathom приостановлен и переименован в O [Oxygen] Agent. Этот сайт сохранён как историческая справка о runtime автономных ИИ-воркеров."
+      "en": "ARCHIVE: Fathom is frozen, suspended, and has been renamed to O [Oxygen] Agent. This site remains a historical reference for the autonomous AI worker runtime.",
+      "ru": "ARCHIVE: проект Fathom заморожен, приостановлен и переименован в O [Oxygen] Agent. Этот сайт сохранён как историческая справка о runtime автономных ИИ-воркеров."
     }
   },
   "video": {
@@ -192,8 +192,8 @@ export const translations = {
   },
   "footer": {
     "desc": {
-      "en": "Self-hosted autonomous AI workers for research, code, computer use, scheduled operations, durable memory, and governed automation.",
-      "ru": "Автономные ИИ-воркеры в вашем контуре для исследований, кода, работы за компьютером, операций по расписанию, долговечной памяти и управляемой автоматизации."
+      "en": "ARCHIVE: O [Oxygen] Agent, formerly Fathom, is frozen and retained only as a historical reference.",
+      "ru": "ARCHIVE: O [Oxygen] Agent, ранее Fathom, заморожен и сохранён только как историческая справка."
     },
     "product": {
       "en": "Product",
@@ -256,8 +256,8 @@ export const translations = {
       "ru": "Конфиденциальность"
     },
     "rights": {
-      "en": "© 2026 Fathom — IP Yakushev German Konstantinovich. Tashkent, Uzbekistan.",
-      "ru": "© 2026 Fathom — ИП Якушев Герман Константинович. Ташкент, Узбекистан."
+      "en": "© 2026 O [Oxygen] Agent — archived Fathom project. IP Yakushev German Konstantinovich. Tashkent, Uzbekistan.",
+      "ru": "© 2026 O [Oxygen] Agent — архивный проект Fathom. ИП Якушев Герман Константинович. Ташкент, Узбекистан."
     },
     "cli": {
       "en": "CLI Reference",
@@ -782,16 +782,16 @@ export const translations = {
   },
   "landing": {
       "badge": {
-        "en": "Universal autonomous AI worker",
-        "ru": "Универсальный автономный ИИ-сотрудник"
+        "en": "ARCHIVE · O [Oxygen] Agent, formerly Fathom",
+        "ru": "ARCHIVE · O [Oxygen] Agent, ранее Fathom"
       },
       "title": {
         "en": "One worker.<br /><em class=\"it\">Every</em> job done.",
         "ru": "Один сотрудник.<br /><em class=\"it\">Любая</em> задача решена."
       },
       "subtitle": {
-        "en": "Fathom is a universal AI worker you self-host: it runs outreach, does deep research, writes code, operates a computer, and works on a schedule — with durable memory, governance, and human review built into one runtime.",
-        "ru": "Fathom — автономная платформа цифровых сотрудников в вашем контуре: аутрич, глубокие исследования, код, управление компьютером и процессы по расписанию. С постоянной памятью, политиками безопасности и контролем человека в едином рантайме."
+        "en": "ARCHIVE: Fathom, now O [Oxygen] Agent, is frozen and no longer current. This page is a historical reference for the self-hosted runtime that ran outreach, research, code, computer use, and scheduled operations.",
+        "ru": "ARCHIVE: Fathom, теперь O [Oxygen] Agent, заморожен и больше не актуален. Эта страница — историческая справка о self-hosted рантайме для аутрича, исследований, кода, управления компьютером и операций по расписанию."
       },
       "cta1": {
         "en": "Start building",
