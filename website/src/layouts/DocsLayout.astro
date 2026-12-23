@@ -1,4 +1,5 @@
 ---
+// ARCHIVE: project frozen/suspended and renamed to O [Oxygen] Agent; no longer current.
 import '../styles/global.css';
 import JsonLd from '../components/JsonLd.astro';
 
@@ -9,7 +10,9 @@ interface Props {
   ruTranslated?: boolean;
 }
 
-const { title, description = 'Fathom documentation for a universal autonomous AI worker runtime: tools, sessions, HTTP API, MCP, security, and architecture.', activePage = '', ruTranslated = false } = Astro.props;
+const { title, description = 'ARCHIVE: Fathom documentation is frozen and no longer current. The project has been renamed to O [Oxygen] Agent.', activePage = '', ruTranslated = false } = Astro.props;
+const archivedTitle = title.startsWith('[ARCHIVE]') ? title : `[ARCHIVE] ${title}`;
+const archivedDescription = description.startsWith('ARCHIVE:') ? description : `ARCHIVE: this documentation is frozen and no longer current. ${description}`;
 const SITE = 'https://fathom.uz';
 const isRu = Astro.currentLocale === 'ru';
 const rawPath = Astro.url.pathname.replace(/^\/ru(\/|$)/, '$1') || '/';
@@ -119,7 +122,7 @@ const nextItem = curIdx >= 0 && curIdx < flatNav.length - 1 ? flatNav[curIdx + 1
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content={description} />
+    <meta name="description" content={archivedDescription} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/favicon.svg" />
     <link rel="manifest" href="/site.webmanifest" />
@@ -130,25 +133,25 @@ const nextItem = curIdx >= 0 && curIdx < flatNav.length - 1 ? flatNav[curIdx + 1
     <link rel="alternate" hreflang="ru" href={canonicalRu} />
     <link rel="alternate" hreflang="x-default" href={canonicalEn} />
     <meta name="robots" content="index, follow" />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
+    <meta property="og:title" content={archivedTitle} />
+    <meta property="og:description" content={archivedDescription} />
     <meta property="og:type" content="article" />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={isRu ? 'ru_RU' : 'en_US'} />
     <meta property="og:locale:alternate" content={isRu ? 'en_US' : 'ru_RU'} />
-    <meta property="og:site_name" content="Fathom — Autonomous AI Workers" />
+    <meta property="og:site_name" content="O [Oxygen] Agent — archived Fathom project" />
     <meta property="og:image" content={`${SITE}/og-image.png`} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Fathom — One worker. Every job done." />
+    <meta property="og:image:alt" content="ARCHIVE: Fathom is now O [Oxygen] Agent." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:title" content={archivedTitle} />
+    <meta name="twitter:description" content={archivedDescription} />
     <meta name="twitter:image" content={`${SITE}/og-image.png`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Cormorant+Garamond:ital,wght@1,400;1,500;1,600&subset=latin,cyrillic,cyrillic-ext&display=swap" rel="stylesheet" />
-    <title>{title}</title>
+    <title>{archivedTitle}</title>
     <JsonLd data={{
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
@@ -175,6 +178,7 @@ const nextItem = curIdx >= 0 && curIdx < flatNav.length - 1 ? flatNav[curIdx + 1
     </script>
   </head>
   <body>
+    <div class="archive-banner" role="status" data-i18n="archive.banner">ARCHIVE: This project is frozen, suspended, and has been renamed to O [Oxygen] Agent.</div>
     <a class="skip-link" href="#main" data-i18n="docsNav.skipLink">Skip to content</a>
     <nav class="docstop-nav" aria-label="Documentation">
       <div class="docstop-nav-inner">
@@ -304,6 +308,17 @@ const nextItem = curIdx >= 0 && curIdx < flatNav.length - 1 ? flatNav[curIdx + 1
     </div>
 
     <style>
+      .archive-banner {
+        background: #7f1d1d;
+        color: #fff;
+        padding: 8px 24px;
+        text-align: center;
+        font-family: var(--font-mono);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+      }
+
       .docstop-nav {
         position: sticky;
         top: 0;

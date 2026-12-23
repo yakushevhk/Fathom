@@ -3,8 +3,8 @@ export { LANGS, DEFAULT_LANG } from './langnav.js';
 export const translations = {
   "archive": {
     "banner": {
-      "en": "ARCHIVE: This project is suspended and has been renamed to O [Oxygen] Agent.",
-      "ru": "ARCHIVE: проект приостановлен и переименован в O [Oxygen] Agent."
+      "en": "ARCHIVE: This project is frozen, suspended, and has been renamed to O [Oxygen] Agent.",
+      "ru": "ARCHIVE: проект заморожен, приостановлен и переименован в O [Oxygen] Agent."
     }
   },
   "site": {
