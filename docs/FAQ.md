@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Frequently Asked Questions
 
 Common questions about Fathom agent behavior, configuration, data management, computer use, and troubleshooting.

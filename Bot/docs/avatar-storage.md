@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Avatar attachment lifecycle
 
 Bot avatars intentionally reuse the image attachment store. Uploads and

@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Long-term semantic memory (pr-memory)
 
 A durable agent knowledge base in SQLite, built after the

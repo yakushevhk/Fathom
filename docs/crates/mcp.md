@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Crate documentation: `crates/mcp`
 
 The `mcp` crate implements a client and server for the **MCP (Model Context Protocol)** — a standard for connecting external tools to LLM agents. Supports two transports: **stdio** (running the server as a child process) and **Streamable HTTP** (POST requests to a remote endpoint with optional OAuth authentication). Includes a bridge (`bridge`) for registering remote MCP tools in the local agent tool registry.

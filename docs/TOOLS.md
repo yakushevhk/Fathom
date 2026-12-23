@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Tool Reference
 
 **63 always-registered tools (+ up to 5 CDP + up to 6 computer)** available to agents (+6 computer-use tools when the Playwright computer service is running). Each implements the `Tool` trait and is automatically registered in `ToolRegistry`.

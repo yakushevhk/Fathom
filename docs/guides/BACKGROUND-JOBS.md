@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Background jobs
 
 A guide to Fathom's durable background-job system — submitting long-running research tasks, monitoring progress, handling failures, and automating recurring work.

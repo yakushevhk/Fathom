@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # `crates/mcp` Crate Documentation
 
 The `mcp` crate implements a client and server for the **MCP (Model Context Protocol)** — a JSON-RPC-based standard for connecting external tools to LLM agents. Developed by Anthropic, MCP defines a lifecycle where a client and server negotiate capabilities during initialization, then exchange JSON-RPC request/response messages for tool discovery, tool invocation, and real-time notifications.

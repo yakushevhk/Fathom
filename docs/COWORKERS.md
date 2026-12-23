@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Coworkers, Channels & Schedules
 
 > Persistent worker profiles, cron-like scheduling, and configured notification channels for recurring autonomous operations.

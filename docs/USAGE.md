@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # CLI Usage
 
 The `fathom` binary is a **universal autonomous AI worker runtime**. It accepts a natural-language task, can decompose it into hierarchical sub-agent work, and executes through the configured tools and model. Research is one workflow; the same interfaces support code and data tasks, browser/computer work, recurring operations, and other tool-driven jobs. Fathom is self-hosted: you run the binary locally or on infrastructure you control.

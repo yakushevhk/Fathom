@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Terminal setup
 
 Install [Node.js](https://nodejs.org/) 24 or newer, then choose either way to run Parallel:

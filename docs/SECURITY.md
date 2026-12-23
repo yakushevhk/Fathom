@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Fathom Security Model
 
 This document describes the security mechanisms built into Fathom. Every section references actual code; no mechanisms are described that do not exist in the codebase.

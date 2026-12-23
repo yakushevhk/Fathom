@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Fathom Desktop Client
 
 Tauri v2 desktop client for the **Fathom** autonomous AI worker platform, built with React 19, Vite, and Rust.

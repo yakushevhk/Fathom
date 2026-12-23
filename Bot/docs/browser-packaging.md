@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Browser-ready desktop packages
 
 Desktop installers include the pinned `agent-browser` engine and Chromium

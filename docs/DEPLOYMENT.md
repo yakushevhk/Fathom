@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Deployment Guide
 
 Production deployment options and operational procedures for the Fathom HTTP API server.

@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # 02. Tool calling: from JSON in LLM response to execution on cores
 
 This file is a deep dive into the path of a single tool call through the system.

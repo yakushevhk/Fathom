@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # HTTP API
 
 Fathom provides a self-hosted REST API built on **Axum** for controlling autonomous worker sessions. It exposes session lifecycle and agent inspection, SSE event streams, steering and approvals, optional memory and jobs, optional computer relay, credentials, coworkers/channels/schedules, governance, redacted replay, observability, notifications, and a read-only AG-UI compatibility bridge. API-key authentication and rate limiting apply when configured; loopback is the default bind surface.

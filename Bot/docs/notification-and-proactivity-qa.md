@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Agent notifications and proactivity QA
 
 Parallel treats **proactivity as an explicit trigger**, not as a hidden

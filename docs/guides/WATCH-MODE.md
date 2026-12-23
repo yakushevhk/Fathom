@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Watch Mode — Scheduled Harvesting
 
 Watch mode turns a one-shot research query into a **repeating harvest loop** that detects new contacts across runs and alerts you via configured notification channels. It is designed for ongoing monitoring: competitor team tracking, lead-gen drip campaigns, job board surveillance, and any scenario where you want to know when new people appear in a target set.

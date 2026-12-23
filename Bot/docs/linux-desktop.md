@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Ubuntu Desktop
 
 Parallel has an Ubuntu 24.04 LTS x86_64 desktop beta. The Electron package embeds the harness server, so

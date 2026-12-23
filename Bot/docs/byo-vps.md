@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Bring Your Own VPS
 
 Parallel can turn a Linux server you already own into a bot's computer. The agent process stays on your

@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # fathom — tool layer benchmarks
 
 host: macos · cores: 10 · files: 16 × ~2047 KB · release build

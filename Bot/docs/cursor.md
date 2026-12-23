@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Cursor Agent CLI
 
 Cursor is an optional Parallel engine. Parallel runs the official

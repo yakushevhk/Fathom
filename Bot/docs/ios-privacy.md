@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # OpenMausMobile privacy
 
 OpenMausMobile is a companion for an Parallel service chosen and operated

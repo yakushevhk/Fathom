@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # `pr-core` — Complete Crate Documentation
 
 > The `pr-core` crate is the fundamental core of the Fathom Agent system.

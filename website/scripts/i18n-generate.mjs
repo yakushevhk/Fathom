@@ -154,6 +154,9 @@ function translateHtml(html, lang, langRoot, pageUrl) {
       }
     }
 
+    if (localizedTitle && !localizedTitle.startsWith('[ARCHIVE]')) {
+      localizedTitle = `[ARCHIVE] ${localizedTitle}`;
+    }
     if (localizedTitle) {
       titleNode.childNodes = [{ nodeName: '#text', value: localizedTitle }];
     }

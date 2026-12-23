@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Local Docker Deployment Guide
 
 Complete guide for building, running, and pairing **Parallel** locally using Docker and Docker Compose.

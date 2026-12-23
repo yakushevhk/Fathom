@@ -202,7 +202,7 @@ export function Sidebar() {
             <div className="absolute inset-1.5 border border-white/40 rounded-full" />
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-1 h-3 bg-white/80" />
           </div>
-          <span className="font-semibold text-sm">Fathom</span>
+          <span className="font-semibold text-sm">O [Oxygen] Agent</span>
 
           {/* Engine health indicator */}
           <div

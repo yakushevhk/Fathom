@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # TUI Guide
 
 Interactive terminal UI for Fathom, built with [ratatui](https://ratatui.rs/) and [crossterm](https://github.com/crossterm-rs/crossterm). Provides a live tree view of the agent hierarchy, streaming output, event log, and operator control for approvals and questions.

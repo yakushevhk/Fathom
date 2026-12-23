@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # OpenCode
 
 OpenCode is an optional Parallel engine. Parallel runs the maintained

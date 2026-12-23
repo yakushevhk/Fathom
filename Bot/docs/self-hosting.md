@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Self-hosting the Parallel server
 
 Run the harness server on an always-on Linux box (a VPS, a home server, a

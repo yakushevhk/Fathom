@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Governed Computer Architecture
 
 Fathom now exposes an OpenBot-like governed computer surface without replacing its Rust agent runtime.

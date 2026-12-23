@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # 04. Parsing: parse_html and extract_json
 
 Before this iteration, the agent could only read web pages as flat text

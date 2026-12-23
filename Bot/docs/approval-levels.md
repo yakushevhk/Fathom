@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Approval levels
 
 Approval levels belong to a bot and apply to its next provider turn, including

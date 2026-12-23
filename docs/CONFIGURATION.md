@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Configuration
 
 The config is stored in `~/.fathom/config.toml` (TOML). Entire sections may be omitted and receive their section defaults. When a section is present, required fields for that section still must be supplied; consult the tables below before creating partial provider, MCP, or hook entries.

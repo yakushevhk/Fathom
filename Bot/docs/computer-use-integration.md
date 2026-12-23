@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Computer use & browser use in Parallel
 
 Decision doc, 2026-08-12. How bots in Parallel get local computer use and

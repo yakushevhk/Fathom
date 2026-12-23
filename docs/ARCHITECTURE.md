@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Architecture
 
 Fathom is a self-hosted Rust runtime for autonomous remote AI workers, organized as a modular **13-crate** Cargo workspace. The core combines a `tokio` agent loop, broadcast event bus, pluggable tool execution, persistence, and a coordinator that can delegate work to sub-agents. Research is one workflow, not the system boundary: the same runtime can plan tool-driven code, data, browser, or recurring tasks when the relevant tools and services are configured. HTTP/SSE/AG-UI, TUI, MCP, memory, governance, credentials, notifications, replay, observability, desktop GPUI, and optional computer supervision sit around that runtime.

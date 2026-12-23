@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Full architectural documentation for `pr-agent`
 
 > Every function is described step by step, down to individual lines of code.

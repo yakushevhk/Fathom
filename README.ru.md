@@ -1,3 +1,8 @@
+# [ARCHIVE] Fathom → O [Oxygen] Agent
+
+> [!WARNING]
+> **ARCHIVE:** проект приостановлен и переименован в **O [Oxygen] Agent**. Этот репозиторий сохранён только как историческая справка.
+
 <p align="center">
   <img src="assets/fathom.png" alt="Логотип Fathom" width="75%">
 </p>

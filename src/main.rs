@@ -11,7 +11,7 @@ use tracing_subscriber::EnvFilter;
 #[derive(Parser)]
 #[command(
     name = "fathom",
-    about = "Universal autonomous AI worker — research, outreach, code, computer use",
+    about = "ARCHIVE: project suspended and renamed to O [Oxygen] Agent — historical autonomous AI worker runtime",
     version
 )]
 struct Cli {

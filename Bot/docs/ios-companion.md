@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # iOS companion architecture
 
 The iOS app is a thin, native client for the Parallel instance running on

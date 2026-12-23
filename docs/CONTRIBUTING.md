@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Contributing to Fathom
 
 Welcome to Fathom — the universal autonomous AI worker. This guide covers everything you need to start contributing: building from source, understanding the architecture, adding tools and integrations, and submitting pull requests.

@@ -56,7 +56,7 @@ index_html = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Fathom Whitepaper — 42-Page Master Presentation Deck</title>
+  <title>[ARCHIVE] Fathom Whitepaper — 42-Page Master Presentation Deck</title>
   <link rel="stylesheet" href="styles.css">
   <style>
     .deck-nav {{

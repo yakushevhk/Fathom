@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # MCP Integration Guide
 
 **Model Context Protocol** (MCP) is a JSON-RPC 2.0–based standard for connecting external tools to LLM agents. Fathom implements both sides of the protocol:

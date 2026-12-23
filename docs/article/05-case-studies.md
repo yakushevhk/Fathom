@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # 05. Live case studies: six sessions with a real LLM
 
 All sessions ran the release binary against a real LLM

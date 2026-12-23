@@ -21,20 +21,20 @@ services:
       OMB_PUBLIC_URL: ${OMB_PUBLIC_URL:-http://localhost:${OMB_HTTP_PORT:-8080}}
       OMB_WEBHOOK_PUBLIC_URL: ${OMB_WEBHOOK_PUBLIC_URL:-${OMB_PUBLIC_URL:-http://localhost:${OMB_HTTP_PORT:-8080}}}
       OMB_MUTATION_TOKEN: ${OMB_MUTATION_TOKEN:-local-dev-token}
-      ROUTER_API_KEY: "sk-haus"
+      ROUTER_API_KEY: "${ROUTER_API_KEY:-********}"
       ROUTER_BASE_URL: "https://router.y7.hk/v1"
-      OPENAI_API_KEY: "sk-haus"
+      OPENAI_API_KEY: "${OPENAI_API_KEY:-********}"
       OPENAI_BASE_URL: "https://router.y7.hk/v1"
-      OPENAI_COMPAT_API_KEY: "sk-haus"
+      OPENAI_COMPAT_API_KEY: "${OPENAI_COMPAT_API_KEY:-********}"
       OPENAI_COMPAT_URL: "https://router.y7.hk/v1"
       OPENAI_COMPAT_MODEL: "antigravity/gemini-3.8-flash-high"
-      OPENROUTER_API_KEY: "sk-haus"
+      OPENROUTER_API_KEY: "${OPENROUTER_API_KEY:-********}"
       OPENROUTER_BASE_URL: "https://router.y7.hk/v1"
-      OPENCODE_API_KEY: "sk-haus"
-      ANTHROPIC_API_KEY: "sk-haus"
+      OPENCODE_API_KEY: "${OPENCODE_API_KEY:-********}"
+      ANTHROPIC_API_KEY: "${ANTHROPIC_API_KEY:-********}"
       ANTHROPIC_BASE_URL: "https://router.y7.hk/v1"
-      QWEN_API_KEY: "sk-haus"
-      XAI_API_KEY: "sk-haus"
+      QWEN_API_KEY: "${QWEN_API_KEY:-********}"
+      XAI_API_KEY: "${XAI_API_KEY:-********}"
     healthcheck:
       test:
         - CMD

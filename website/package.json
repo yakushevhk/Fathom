@@ -27,5 +27,6 @@
   },
   "overrides": {
     "path-to-regexp": "^6.3.0"
-  }
+  },
+  "description": "ARCHIVE: Fathom website; project suspended and renamed to O [Oxygen] Agent."
 }

@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Bring your own engine
 
 Two zero-code ways to run Parallel bots on an engine the app doesn't ship.

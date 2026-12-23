@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Bring your own MCP servers
 
 Open **Plugins → MCP servers → Add server** to give your bots tools from a

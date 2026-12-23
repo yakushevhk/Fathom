@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Governance
 
 > Policy engine, audit trail, credentials vault — safety and compliance for autonomous AI workers.

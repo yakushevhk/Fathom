@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # pr-ax — AX orchestrator for Fathom
 
 `pr-ax` is Fathom's standalone Rust implementation of the

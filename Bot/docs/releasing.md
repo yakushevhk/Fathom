@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Releasing
 
 For a normal release, run **Actions → Prepare next release → Run workflow** and

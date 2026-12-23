@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Documentation: `pr-tools` module — all Research Agent tools
 
 > Full documentation on the internal implementation of each tool in `crates/tools/src/`.

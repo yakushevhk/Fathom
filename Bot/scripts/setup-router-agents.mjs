@@ -16,7 +16,13 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ROUTER_URL = (process.env.ROUTER_BASE_URL || process.env.OPENAI_BASE_URL || "https://router.y7.hk/v1").replace(/\/+$/, "");
-const ROUTER_KEY = process.env.ROUTER_API_KEY || process.env.OPENAI_API_KEY || "sk-haus";
+function requireRouterKey() {
+  const key = process.env.ROUTER_API_KEY || process.env.OPENAI_API_KEY;
+  if (!key || key.includes("*")) {
+    throw new Error("ROUTER_API_KEY or OPENAI_API_KEY must be set to a real credential");
+  }
+  return key;
+}
 const DATA_DIR = process.env.HOME || "/data";
 
 const ONLY_MODEL = "antigravity/gemini-3.8-flash-high";
@@ -39,6 +45,7 @@ function ensureFile(path, content) {
 }
 
 export async function setupRouterAgents() {
+  const ROUTER_KEY = requireRouterKey();
   console.log(`[setup-router-agents] Configuring agents exclusively for: ${ONLY_MODEL}`);
 
   // 1. Claude (~/.claude/settings.json)

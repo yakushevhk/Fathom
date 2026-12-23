@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Contributing to Parallel
 
 Thanks for wanting to help — community PRs have already shipped in this repo, and more are welcome.

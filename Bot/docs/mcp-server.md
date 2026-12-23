@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Parallel MCP server
 
 The Parallel desktop app includes a local stdio MCP server. It lets another MCP client coordinate your

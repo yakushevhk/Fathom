@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Desktop-to-desktop companion mode
 
 Every Parallel desktop build can play either role:

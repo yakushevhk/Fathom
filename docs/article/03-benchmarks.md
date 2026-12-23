@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Benchmarks: tool execution layer
 
 The LLM decides *what* to do — tools do the work. Between decision and execution

@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Bot memory
 
 Every bot keeps notes between tasks. The notes are plain markdown files in a

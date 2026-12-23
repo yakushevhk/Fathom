@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Fathom Desktop (GPUI)
 
 High-performance, GPU-accelerated native desktop client for the **Fathom** autonomous AI coworker platform, built in **Rust** using **GPUI** (Zed's GPU-accelerated UI framework) with 1:1 feature parity to [CopilotKit/openbot](https://github.com/CopilotKit/openbot).

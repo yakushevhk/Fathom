@@ -7,7 +7,8 @@ interface Props {
   description?: string;
 }
 
-const { title, description = 'Fathom is a self-hosted Rust runtime for autonomous remote AI workers with planning, tools, durable memory, governance, scheduling, and operator interfaces.' } = Astro.props;
+const { title, description = 'ARCHIVE: Fathom is suspended and has been renamed to O [Oxygen] Agent. This site remains as a historical reference for the self-hosted Rust runtime.' } = Astro.props;
+const archivedTitle = title.startsWith('[ARCHIVE]') ? title : `[ARCHIVE] ${title}`;
 const SITE = 'https://fathom.uz';
 const isRu = Astro.currentLocale === 'ru';
 const rawPath = Astro.url.pathname.replace(/^\/ru(\/|$)/, '$1') || '/';
@@ -34,32 +35,32 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
     <link rel="alternate" hreflang="ru" href={canonicalRu} />
     <link rel="alternate" hreflang="x-default" href={canonicalEn} />
     <meta name="robots" content="index, follow" />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={archivedTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={isRu ? 'ru_RU' : 'en_US'} />
     <meta property="og:locale:alternate" content={isRu ? 'en_US' : 'ru_RU'} />
-    <meta property="og:site_name" content="Fathom — Autonomous AI Workers" />
+    <meta property="og:site_name" content="O [Oxygen] Agent — archived Fathom project" />
     <meta property="og:image" content={`${SITE}/og-image.png`} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Fathom — One worker. Every job done." />
+    <meta property="og:image:alt" content="ARCHIVE: Fathom is now O [Oxygen] Agent." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={title} />
+    <meta name="twitter:title" content={archivedTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={`${SITE}/og-image.png`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Cormorant+Garamond:ital,wght@1,400;1,500;1,600&subset=latin,cyrillic,cyrillic-ext&display=swap" rel="stylesheet" />
-    <title>{title}</title>
+    <title>{archivedTitle}</title>
     <JsonLd data={{
       '@context': 'https://schema.org',
       '@graph': [
         {
           '@type': 'Organization',
           '@id': `${SITE}/#organization`,
-          name: 'Fathom — Autonomous AI Workers',
+          name: 'O [Oxygen] Agent — archived Fathom project',
           url: SITE,
           logo: `${SITE}/favicon.svg`,
           description,
@@ -70,7 +71,7 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
         {
           '@type': 'WebSite',
           '@id': `${SITE}/#website`,
-          name: 'Fathom — Autonomous AI Workers',
+          name: 'O [Oxygen] Agent — archived Fathom project',
           url: SITE,
           publisher: { '@id': `${SITE}/#organization` },
           inLanguage: ['en', 'ru'],
@@ -80,7 +81,7 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
           '@type': 'WebPage',
           '@id': `${canonical}#webpage`,
           url: canonical,
-          name: title,
+          name: archivedTitle,
           description,
           isPartOf: { '@id': `${SITE}/#website` },
           about: { '@id': `${SITE}/#organization` },
@@ -98,7 +99,6 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
         }
       ]
     }} />
-    <script is:inline>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "y3qoy4b9ng");</script>
     <script is:inline>
       (function () {
         document.documentElement.classList.add('js');
@@ -115,6 +115,7 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
     </script>
   </head>
   <body>
+    <div class="archive-banner" role="status" data-i18n="archive.banner">ARCHIVE: This project is suspended and has been renamed to O [Oxygen] Agent.</div>
     <a class="skip-link" href="#main" data-i18n="nav.skipToContent">Skip to content</a>
     <nav class="topnav" aria-label="Main navigation">
       <div class="container nav-inner">
@@ -345,6 +346,17 @@ const crumbName = title.replace(/\s*[—–]\s*Fathom.*$/, '');
     </footer>
 
     <style>
+      .archive-banner {
+        background: #7f1d1d;
+        color: #fff;
+        padding: 8px var(--container-padding);
+        text-align: center;
+        font-family: var(--font-mono);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+      }
+
       .topnav {
         position: sticky;
         top: 0;

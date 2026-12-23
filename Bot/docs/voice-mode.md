@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Voice in Parallel
 
 Decision doc, 2026-08-14. How bots speak, and how you hold a conversation with

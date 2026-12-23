@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Fathom — Crate Documentation
 
 > Complete technical documentation for each of the **13 crates** in the Fathom workspace. Each document describes **every function** with a full algorithm, SQL queries, edge cases, and interactions with other modules. This index page provides an architectural overview, the dependency graph, CLI entry points, and the design rationale behind the crate decomposition.

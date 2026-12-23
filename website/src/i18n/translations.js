@@ -1,14 +1,20 @@
 export { LANGS, DEFAULT_LANG } from './langnav.js';
 
 export const translations = {
+  "archive": {
+    "banner": {
+      "en": "ARCHIVE: This project is suspended and has been renamed to O [Oxygen] Agent.",
+      "ru": "ARCHIVE: проект приостановлен и переименован в O [Oxygen] Agent."
+    }
+  },
   "site": {
     "home_title": {
-      "en": "Fathom — One Universal AI Worker for Every Job",
-      "ru": "Fathom — Автономные цифровые сотрудники в вашем контуре"
+      "en": "[ARCHIVE] Fathom — now O [Oxygen] Agent",
+      "ru": "[ARCHIVE] Fathom — теперь O [Oxygen] Agent",
     },
     "home_desc": {
-      "en": "Fathom is the universal autonomous AI worker: outreach and lead generation, deep research, code, computer use, and scheduled operations — with memory, governance, and human review in one self-hosted runtime.",
-      "ru": "Fathom — автономная платформа цифровых сотрудников в вашем контуре: аутрич, исследования, код, управление компьютером и процессы по расписанию с памятью и безопасностью."
+      "en": "ARCHIVE: Fathom is suspended and has been renamed to O [Oxygen] Agent. This site remains a historical reference for the autonomous AI worker runtime.",
+      "ru": "ARCHIVE: проект Fathom приостановлен и переименован в O [Oxygen] Agent. Этот сайт сохранён как историческая справка о runtime автономных ИИ-воркеров."
     }
   },
   "video": {

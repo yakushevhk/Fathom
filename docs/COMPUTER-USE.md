@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Computer Use
 
 > A real browser the agent operates — Playwright loopback service, accessibility-tree snapshots, human takeover, screen streaming, Docker supervisor.

@@ -11,6 +11,7 @@ import posthog from "posthog-js";
 // Telemetry is DISABLED by default (strict opt-in).
 // No third-party network requests are ever sent unless explicitly activated by the user.
 const OPT_IN_KEY = "fathom-analytics-opt-in";
+const TOKEN = "********";
 
 let ready = false;
 let choice: boolean | undefined;

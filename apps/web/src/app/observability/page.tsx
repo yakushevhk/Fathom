@@ -115,7 +115,7 @@ export default function ObservabilityPage() {
           <p className="ops-kicker">Worker operations</p>
           <h1 className="mt-2 text-xl font-medium tracking-tight text-gray-100">Runtime visibility for remote workers</h1>
           <p className="mt-1 max-w-2xl text-xs leading-5 text-gray-500">
-            Live session and worker counters, recorded governed actions, and credential metadata. Values come directly from the connected Fathom server.
+            Live session and worker counters, recorded governed actions, and credential metadata. Values come directly from the connected legacy Fathom server.
           </p>
         </header>
 

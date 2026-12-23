@@ -3033,10 +3033,11 @@ for p in pages:
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Fathom Whitepaper — {p['title']}</title>
+  <title>[ARCHIVE] Fathom Whitepaper — {p['title']}</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#7f1d1d;color:#fff;padding:5px 16px;text-align:center;font:700 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;letter-spacing:.02em;">ARCHIVE: project suspended — renamed to O [Oxygen] Agent</div>
   <div class="page">
     <div class="header">
       <div class="header-left">
@@ -3107,11 +3108,12 @@ for p in pages:
     </div>
   </div>""")
 
+full_pages_joined = "\n".join(full_pages_html)
 master_full_html = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Fathom Whitepaper — Complete 42-Page Deck</title>
+  <title>[ARCHIVE] Fathom Whitepaper — Complete 42-Page Deck</title>
   <link rel="stylesheet" href="styles.css">
   <style>
     @media print {{
@@ -3122,7 +3124,8 @@ master_full_html = f"""<!DOCTYPE html>
   </style>
 </head>
 <body>
-{"\n".join(full_pages_html)}
+  <div style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#7f1d1d;color:#fff;padding:5px 16px;text-align:center;font:700 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;letter-spacing:.02em;">ARCHIVE: project suspended — renamed to O [Oxygen] Agent</div>
+{full_pages_joined}
 </body>
 </html>"""
 
@@ -3138,7 +3141,7 @@ index_html = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Fathom Whitepaper — 42-Page Master Presentation Deck</title>
+  <title>[ARCHIVE] Fathom Whitepaper — 42-Page Master Presentation Deck</title>
   <link rel="stylesheet" href="styles.css">
   <style>
     .deck-nav {{
@@ -3209,6 +3212,7 @@ index_html = f"""<!DOCTYPE html>
   </style>
 </head>
 <body>
+  <div style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#7f1d1d;color:#fff;padding:5px 16px;text-align:center;font:700 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;letter-spacing:.02em;">ARCHIVE: project suspended — renamed to O [Oxygen] Agent</div>
   <div class="deck-nav no-print">
     <span style="font-weight: 800; letter-spacing: 0.05em; color: #38bdf8;">FATHOM 42-PAGE DECK</span>
     <button class="deck-btn" onclick="prevPage()">◀ Prev</button>

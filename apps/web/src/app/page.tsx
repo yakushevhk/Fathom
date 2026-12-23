@@ -86,7 +86,7 @@ export default function HomePage() {
   return (
     <div className="flex-1 flex flex-col min-w-0">
       <div className="h-9 flex items-center px-4 border-b border-white/[0.06] text-xs text-gray-400 shrink-0">
-        Fathom Operations Overview
+        O [Oxygen] Agent Operations Overview
       </div>
       <div className="p-4 sm:p-6 overflow-y-auto flex-1 space-y-6">
         <header className="max-w-3xl">
@@ -131,7 +131,7 @@ export default function HomePage() {
             {healthLoading ? (
               <span className="text-xs text-gray-500">Checking control plane connection…</span>
             ) : healthError ? (
-              <span className="text-xs text-red-400"><span className="font-medium">Engine offline.</span> Reconnect the Fathom service to resume autonomous work.</span>
+              <span className="text-xs text-red-400"><span className="font-medium">Engine offline.</span> Reconnect the legacy Fathom service to resume autonomous work.</span>
             ) : health ? (
               <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs">
                 <span className="flex items-center gap-2 text-gray-300"><span className={`w-2 h-2 rounded-full ${health.status === 'ok' ? 'bg-green-500' : 'bg-yellow-500'}`} />{health.status === 'ok' ? 'Control plane online' : health.status}</span>

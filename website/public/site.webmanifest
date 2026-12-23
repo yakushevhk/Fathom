@@ -1,7 +1,7 @@
 {
-  "name": "Fathom — Autonomous AI Workers",
-  "short_name": "Fathom",
-  "description": "Self-hosted Rust runtime for autonomous remote AI workers.",
+  "name": "[ARCHIVE] O [Oxygen] Agent — formerly Fathom",
+  "short_name": "O Agent",
+  "description": "ARCHIVE: the Fathom project is suspended and has been renamed to O [Oxygen] Agent.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0a0a0a",

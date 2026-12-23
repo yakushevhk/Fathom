@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # OSINT & Lead Generation
 
 Fathom is an **OSINT engine for contact harvesting**: agents search for companies and people in open sources, extract emails/phones/social networks, verify and enrich data, store it in a database, and sync with CRM.

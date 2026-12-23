@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Troubleshooting Guide
 
 Common issues encountered while running Fathom, their root causes, and how to resolve them.

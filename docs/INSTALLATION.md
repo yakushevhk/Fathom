@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Installation
 
 Fathom is a self-hosted Rust runtime: install the binary on a workstation or a server you control, configure an OpenAI-compatible LLM endpoint, and choose which interfaces and optional services to expose. A remote deployment is the same binary running under your process manager or container; there is no hosted Fathom service assumed by these instructions.

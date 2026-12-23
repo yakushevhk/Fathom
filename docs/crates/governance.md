@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Crate Documentation `crates/governance`
 
 The `governance` crate (`pr-governance`) provides policy enforcement and audit primitives for **governed computer actions**. It is a small, dependency-light crate: it evaluates explicit **allow/deny rules** against an action context, fails closed, and produces redacted, serializable **audit decision records** that an application boundary (e.g. the server or agent crates) can persist to any sink.

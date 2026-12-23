@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # fathom: article documentation
 
 A complete breakdown of a multi-agent research tool in Rust: architecture,

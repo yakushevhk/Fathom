@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Crate Documentation `crates/supervisor`
 
 The `supervisor` crate (`pr-supervisor`) provides a **Docker-backed lifecycle supervisor** for per-agent computer environments. It manages one Docker container per agent, each with a dedicated workspace volume, profile volume, loopback port, restrictive capabilities, and a health check. The Docker client is intentionally private to the crate — callers can only create, stop, reset, and inspect containers.

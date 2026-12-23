@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Lead Generation Guide
 
 A practical step-by-step walkthrough of the lead-generation pipeline in Fathom. Each stage is a composable tool you can call independently or chain together in a single `fathom run` query.

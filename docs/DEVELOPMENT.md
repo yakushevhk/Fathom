@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Development
 
 Developer guide: project structure, building, testing, adding tools, adding LLM providers, benchmarking, debugging agents, CI/CD, and architectural principles.

@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Research workflow
 
 A practical guide to running effective research sessions with Fathom — from writing a query to interpreting results, handling interruptions, and setting up recurring monitoring.

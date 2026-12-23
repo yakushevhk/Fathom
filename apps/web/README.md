@@ -1,3 +1,6 @@
+> [!WARNING]
+> **ARCHIVE:** This project is suspended and has been renamed to **O [Oxygen] Agent**.
+
 # Fathom Web Dashboard
 
 Next.js 16 control plane and visual dashboard for the **Fathom** autonomous AI worker platform.
