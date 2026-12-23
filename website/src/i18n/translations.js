@@ -26,7 +26,7 @@ export const translations = {
     "runDemo": { "en": "Run in Demo →", "ru": "Запустить в демо →" },
     "chipScenarios": { "en": "15 scenarios", "ru": "15 сценариев" },
     "speed": { "en": "Speed:", "ru": "Скорость:" },
-    "tryDemo": { "en": "▶ Try the live demo", "ru": "▶ Попробовать живое демо" },
+    "tryDemo": { "en": "▶ View archived demo", "ru": "▶ Смотреть архивное демо" },
     "browseDeck": { "en": "Browse the slide deck", "ru": "Открыть слайд-деку" },
     "tlTitle": { "en": "Interactive Timeline", "ru": "Интерактивная шкала" },
     "tlHint": { "en": "Click any segment to jump", "ru": "Нажмите на сегмент для перехода" },
@@ -137,8 +137,8 @@ export const translations = {
       "ru": "GitHub"
     },
     "cta": {
-      "en": "Start building",
-      "ru": "Начать работу"
+      "en": "View archive",
+      "ru": "Открыть архив"
     },
     "menu": {
       "en": "Menu",
@@ -248,8 +248,8 @@ export const translations = {
       "ru": "Вакансии"
     },
     "contact": {
-      "en": "Contact",
-      "ru": "Контакты"
+      "en": "Archive policy",
+      "ru": "Политика архива"
     },
     "privacy": {
       "en": "Privacy",
@@ -697,9 +697,9 @@ export const translations = {
     "cta": { "title": { "en": "Shape a worker for your mission", "ru": "Настройте воркера под задачу" }, "sub": { "en": "Read the personalization guide for profiles, per-role models, denied tools and behavioral tuning.", "ru": "Изучите руководство по профилям, моделям ролей, запрещённым инструментам и настройке поведения." }, "docs": { "en": "Personalization docs", "ru": "Документация по персонализации" } }
   },
   "docsNav":  {
-    "start": { "en": "Getting Started", "ru": "Начало работы" },
+    "start": { "en": "Archived Quickstart", "ru": "Архивный быстрый старт" },
     "quickstart": { "en": "Quickstart", "ru": "Быстрый старт" },
-    "installation": { "en": "Request Access", "ru": "Запросить доступ" },
+    "installation": { "en": "Archived Install", "ru": "Архив установки" },
     "outreach": { "en": "Outreach", "ru": "Аутрич" },
     "outreachGuide": { "en": "Outreach & Leads", "ru": "Аутрич и лиды" },
     "personalization": { "en": "Personalization", "ru": "Персонализация" },
@@ -741,9 +741,9 @@ export const translations = {
     "next": { "en": "Next", "ru": "Далее" },
     "filterPh": { "en": "Filter pages…", "ru": "Фильтр страниц…" },
     "noMatches": { "en": "No matches", "ru": "Ничего не найдено" },
-    "getStarted": { "en": "Get Started →", "ru": "Начать →" },
+    "getStarted": { "en": "Read archive →", "ru": "Читать архив →" },
     "skipLink": { "en": "Skip to content", "ru": "К содержимому" },
-    "getAccess": { "en": "Get Access", "ru": "Получить доступ" },
+    "getAccess": { "en": "Archived install", "ru": "Архив установки" },
     "location": { "en": "Based in Tashkent, Uzbekistan", "ru": "Ташкент, Узбекистан" },
     "toc": { "en": "On this page", "ru": "На этой странице" }
   },
@@ -794,24 +794,24 @@ export const translations = {
         "ru": "ARCHIVE: Fathom, теперь O [Oxygen] Agent, заморожен и больше не актуален. Эта страница — историческая справка о self-hosted рантайме для аутрича, исследований, кода, управления компьютером и операций по расписанию."
       },
       "cta1": {
-        "en": "Start building",
-        "ru": "Начать работу"
+        "en": "Read archived docs",
+        "ru": "Читать архивную документацию"
       },
       "cta2": {
         "en": "See what it can do",
         "ru": "Смотреть возможности"
       },
       "ctaBot": {
-        "en": "Try Fathom Bot →",
-        "ru": "Попробовать Fathom Bot →"
+        "en": "View archived Bot →",
+        "ru": "Смотреть архивный Bot →"
       },
       "hero_mono": {
         "en": "Rust · one binary · memory · governance · schedules",
         "ru": "Rust · один бинарник · память · безопасность · расписания"
       },
       "hero_gh": {
-        "en": "GitHub demo",
-        "ru": "Репозиторий на GitHub"
+        "en": "Archived repository",
+        "ru": "Архивный репозиторий"
       },
       "term": {
         "tag_plan": {
@@ -1382,30 +1382,42 @@ export const translations = {
         "opt_code": { "en": "Code & Computer Work", "ru": "Код и автоматизация за компьютером" },
         "opt_ops": { "en": "Scheduled Operations", "ru": "Фоновые процессы по расписанию" },
         "opt_other": { "en": "Enterprise Custom Pod", "ru": "Индивидуальный Enterprise-контур" },
-        "submit": { "en": "Request Deployment Access →", "ru": "Запросить доступ к развёртыванию →" },
+        "submit": { "en": "Archived — no new access requests", "ru": "Архив — новые запросы доступа не принимаются" },
         "sending": { "en": "Sending request...", "ru": "Отправка заявки..." },
-        "success": { "en": "Thank you! We received your request and will contact you within 24 hours.", "ru": "Спасибо! Заявка принята. Мы свяжемся с вами в течение 24 часов." },
-        "error": { "en": "Failed to send request. Please email us directly at hello@fathom.uz", "ru": "Не удалось отправить форму. Напишите нам напрямую на hello@fathom.uz" }
+        "success": { "en": "This archived project is not accepting new access requests.", "ru": "Этот архивный проект не принимает новые запросы доступа." },
+        "error": { "en": "ARCHIVE: new access requests are not accepted.", "ru": "ARCHIVE: новые запросы доступа не принимаются." }
+      },
+      "archive_panel_kicker": {
+        "en": "ARCHIVED PROJECT",
+        "ru": "АРХИВНЫЙ ПРОЕКТ"
+      },
+      "archive_panel_title": {
+        "en": "No new deployments or access requests are being accepted.",
+        "ru": "Новые развёртывания и запросы доступа не принимаются."
+      },
+      "archive_panel_body": {
+        "en": "The archived source remains available for reading, auditing, and historical migration reference. Any operational use is unsupported and at your own risk.",
+        "ru": "Архивный исходный код доступен для чтения, аудита и исторической миграционной справки. Любое операционное использование не поддерживается и выполняется на ваш риск."
       },
       "cta_title": {
-        "en": "Put a worker on it <em class=\"it\">today</em>",
-        "ru": "Поручите задачу воркеру <em class=\"it\">уже сегодня</em>"
+        "en": "This project is <em class=\"it\">archived</em>",
+        "ru": "Проект <em class=\"it\">архивирован</em>"
       },
       "cta_sub": {
-        "en": "Deployed on infrastructure provisioned for your team. Give your workers access to the tools, memory, and schedules your team controls.",
-        "ru": "Развёртывание на изолированной инфраструктуре под ключ. Предоставьте воркерам доступ к инструментам, памяти и расписаниям под вашим полным контролем."
+        "en": "Fathom is frozen and renamed to O [Oxygen] Agent. The site, repository, documentation, deck, and demos remain available only as a historical reference.",
+        "ru": "Fathom заморожен и переименован в O [Oxygen] Agent. Сайт, репозиторий, документация, дека и демо сохранены только как историческая справка."
       },
       "cta_gh": {
-        "en": "See the demo on GitHub",
-        "ru": "Репозиторий на GitHub"
+        "en": "Browse the archived repository",
+        "ru": "Открыть архивный репозиторий"
       },
       "cta_mail": {
-        "en": "Request access →",
-        "ru": "Запросить доступ →"
+        "en": "Archive policy →",
+        "ru": "Политика архива →"
       },
       "cta_mono": {
-        "en": "fathom run \"your task here\" · docs · request access",
-        "ru": "fathom run \"ваша задача\" · документация · запрос доступа"
+        "en": "archived snapshot · historical documentation · no new access requests",
+        "ru": "архивный снимок · историческая документация · новые запросы доступа не принимаются"
       },
     "hero_run_url": {
       "en": "fathom run",
@@ -1445,8 +1457,8 @@ export const translations = {
           "ru": "Мои данные хранятся на ваших серверах?"
         },
         "a3": {
-          "en": "Fathom runs on servers we provision and manage for you. Sessions, contacts and memory live in your isolated environment. Contact us at hello@fathom.uz for details.",
-          "ru": "Fathom работает на серверах, которые мы предоставляем и обслуживаем для вас. Сессии, контакты и память живут в вашей изолированной среде. Свяжитесь с нами по адресу hello@fathom.uz для подробностей."
+          "en": "Historically, Fathom ran on provisioned servers with isolated sessions, contacts, and memory. The project is archived now; no new managed deployment or support is offered.",
+          "ru": "Исторически Fathom работал на выделенных серверах с изолированными сессиями, контактами и памятью. Сейчас проект архивирован; новое управляемое развёртывание и поддержка не предлагаются."
         },
         "q4": {
           "en": "Which interfaces can operators use?",
@@ -1603,13 +1615,13 @@ export const translations = {
   "pricingCalc": {
     "sectionTitle": { "en": "Interactive Financial Modeling", "ru": "Интерактивный финансовый расчёт" },
     "sectionSub": { "en": "Workforce ROI & TCO Calculator", "ru": "Калькулятор ROI и TCO" },
-    "sectionDesc": { "en": "Calculate your annual savings from deploying autonomous Fathom digital workers versus traditional headcount and fragmented SaaS subscriptions.", "ru": "Рассчитайте годовую экономию от внедрения автономных цифровых воркеров Fathom по сравнению с традиционным штатом и разрозненными SaaS-подписками." },
+    "sectionDesc": { "en": "Historical calculator: compare the archived autonomous-worker cost model against traditional headcount and fragmented SaaS subscriptions.", "ru": "Исторический калькулятор: сравните архивную стоимость автономных воркеров с традиционным штатом и разрозненными SaaS-подписками." },
     "headcountLabel": { "en": "Routine Headcount (SDRs, Researchers, Admins):", "ru": "Штат для рутинных задач (SDR, исследователи, админы):" },
     "salaryLabel": { "en": "Avg Monthly Salary per Employee ($):", "ru": "Средняя зарплата на сотрудника ($):" },
     "saasLabel": { "en": "Monthly SaaS Spend (ZoomInfo, Apollo, DBs, Scraping):", "ru": "Месячные расходы на SaaS (ZoomInfo, Apollo, БД, скрапинг):" },
     "savingsLabel": { "en": "Estimated Annual Net Savings", "ru": "Ожидаемая годовая экономия" },
     "tradLabel": { "en": "Traditional Annual Cost", "ru": "Традиционная годовая стоимость" },
-    "fathomLabel": { "en": "Fathom Fleet Cost", "ru": "Стоимость флота Fathom" },
+    "fathomLabel": { "en": "Historical Fathom Fleet Cost", "ru": "Историческая стоимость флота Fathom" },
     "paybackLabel": { "en": "Estimated ROI Payback", "ru": "Окупаемость ROI" },
     "capacityLabel": { "en": "Capacity Increase", "ru": "Рост производительности" },
     "fasterLabel": { "en": "8.5× Faster", "ru": "8.5× быстрее" },

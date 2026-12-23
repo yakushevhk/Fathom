@@ -270,8 +270,8 @@ export default {
     'docs/quickstart': {
       title: { en: 'Quickstart — Fathom', ru: 'Быстрый старт — Fathom' },
       desc: {
-        en: 'Get started with Fathom autonomous AI workers. Server deployment and access are available by request.',
-        ru: 'Начало работы с автономными ИИ-воркерами Fathom. Деплой на сервере и доступ — по запросу.',
+        en: 'Archived quickstart for Fathom autonomous AI workers, now O [Oxygen] Agent. Retained as a historical reference only.',
+        ru: 'Архивный быстрый старт автономных ИИ-воркеров Fathom, теперь O [Oxygen] Agent. Сохранён только как историческая справка.',
       },
     },
     'docs/recipes': {

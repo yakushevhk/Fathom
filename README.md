@@ -16,7 +16,7 @@
 | **Credentials** | Service keys found in the working tree have been masked with asterisks. Rotate any credentials that were ever committed, distributed, or deployed before relying on this snapshot. |
 | **Future work** | New work should happen under the **O [Oxygen] Agent** name rather than in this archived Fathom codebase. |
 
-The rest of this README is preserved as archival documentation for the suspended Fathom implementation.
+The rest of this README is preserved as archival documentation for the suspended Fathom implementation. See [ARCHIVE.md](ARCHIVE.md) for the canonical archive policy.
 
 <p align="center">
   <img src="assets/fathom.png" alt="Fathom Logo" width="75%">

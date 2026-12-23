@@ -12,7 +12,7 @@ use tracing_subscriber::EnvFilter;
 #[derive(Parser)]
 #[command(
     name = "fathom",
-    about = "ARCHIVE: project suspended and renamed to O [Oxygen] Agent — historical autonomous AI worker runtime",
+    about = "ARCHIVE: project frozen, suspended, no longer current, and renamed to O [Oxygen] Agent — historical autonomous AI worker runtime",
     version
 )]
 struct Cli {

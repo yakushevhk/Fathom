@@ -1,6 +1,7 @@
 {
   "name": "@fathom/computer",
   "version": "0.3.0",
+  "description": "ARCHIVE: Fathom computer-use service; project frozen, suspended, no longer current, and renamed to O [Oxygen] Agent.",
   "private": true,
   "type": "module",
   "scripts": {

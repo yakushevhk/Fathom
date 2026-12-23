@@ -4,41 +4,41 @@
 export default {
   install: {
     hero: {
-      badge: { en: 'Install', ru: 'Установка' },
-      title: { en: 'One binary. Every runtime.', ru: 'Один бинарник. Любой рантайм.' },
+      badge: { en: 'Archived install', ru: 'Архив установки' },
+      title: { en: 'One binary. Historical runtime snapshot.', ru: 'Один бинарник. Исторический снимок рантайма.' },
       sub: {
-        en: 'Fathom is a source-available, self-hosted runtime for autonomous work. Server deployment and access are available by request.',
-        ru: 'Fathom — доступный по исходному коду self-hosted рантайм для автономной работы. Развёртывание на сервере и доступ доступны по запросу.',
+        en: 'Fathom is an archived, source-available self-hosted runtime snapshot. This page is retained only as a historical installation reference.',
+        ru: 'Fathom — архивный source-available снимок self-hosted рантайма. Эта страница сохранена только как историческая справка по установке.',
       },
     },
     contact: {
-      title: { en: 'Contact us for access', ru: 'Свяжитесь с нами для доступа' },
+      title: { en: 'Archived installation reference', ru: 'Архивная справка по установке' },
       body: {
-        en: 'Self-hosted deployment is currently available by request. Get in touch and we\'ll set up a server for you with full access to the runtime, API, and dashboard.',
-        ru: 'Self-hosted развёртывание сейчас доступно по запросу. Свяжитесь с нами, и мы настроим для вас сервер с полным доступом к рантайму, API и дашборду.',
+        en: 'Self-hosted deployment is no longer provisioned. The archived repository and documentation describe the final runtime, API, and dashboard state for reference only.',
+        ru: 'Self-hosted развёртывание больше не предоставляется. Архивный репозиторий и документация описывают финальное состояние рантайма, API и дашборда только для справки.',
       },
       footnote: {
-        en: 'We\'ll respond within 24 hours with server credentials and documentation.',
-        ru: 'Мы ответим в течение 24 часов с учётными данными сервера и документацией.',
+        en: 'No new server credentials or onboarding are issued. Use the repository history as the canonical archived snapshot.',
+        ru: 'Новые серверные учётные данные и онбординг больше не выдаются. Используйте историю репозитория как каноничный архивный снимок.',
       },
     },
     cta: {
-      title: { en: 'Ready to get started?', ru: 'Готовы начать?' },
-      sub: { en: 'Email us to request server access and we\'ll get you set up.', ru: 'Напишите нам, чтобы запросить доступ к серверу, и мы всё настроим.' },
-      next: { en: 'Contact us →', ru: 'Свяжитесь с нами →' },
+      title: { en: 'Browse the archived documentation', ru: 'Открыть архивную документацию' },
+      sub: { en: 'The installation guide remains for historical reference only; no new access is provisioned.', ru: 'Руководство по установке сохранено только для исторической справки; новый доступ не предоставляется.' },
+      next: { en: 'Archived repository →', ru: 'Архивный репозиторий →' },
       docs: { en: 'Documentation', ru: 'Документация' },
     },
   },
   pricingPage: {
     hero: {
-      badge: { en: 'Access', ru: 'Доступ' },
-      title: { en: 'Remote AI workers <em class="it">on your team.</em>', ru: 'Удалённые ИИ-воркеры <em class="it">в вашей команде.</em>' },
-      sub: { en: 'Fathom deploys on dedicated infrastructure for your team. Contact us for access — we\'ll set up a server with full runtime, API, dashboard, and memory.', ru: 'Fathom разворачивается на выделенной инфраструктуре для вашей команды. Свяжитесь с нами для доступа — мы настроим сервер с полным рантаймом, API, дашбордом и памятью.' },
+      badge: { en: 'Archived pricing', ru: 'Архивные цены' },
+      title: { en: 'Historical pricing <em class="it">and ROI model.</em>', ru: 'Историческая модель <em class="it">цен и ROI.</em>' },
+      sub: { en: 'Fathom is archived and no longer offered as a managed deployment. These figures remain as historical pricing and ROI assumptions.', ru: 'Fathom архивирован и больше не предлагается как управляемое развёртывание. Эти цифры сохранены как исторические ценовые и ROI-допущения.' },
     },
     contact: {
-      title: { en: 'Request access', ru: 'Запросить доступ' },
-      body: { en: 'We provision servers for your team with full access to the Fathom runtime, CLI, TUI, API, dashboard, and integrations. Email us to get started.', ru: 'Мы предоставляем серверы для вашей команды с полным доступом к рантайму Fathom, CLI, TUI, API, дашборду и интеграциям. Напишите нам, чтобы начать.' },
-      footnote: { en: 'We\'ll respond within 24 hours with server credentials and documentation.', ru: 'Мы ответим в течение 24 часов с учётными данными сервера и документацией.' },
+      title: { en: 'No new access requests', ru: 'Новые запросы доступа не принимаются' },
+      body: { en: 'Managed servers are no longer provisioned. The archived documentation describes the final runtime, CLI, TUI, API, dashboard, and integrations for reference only.', ru: 'Управляемые серверы больше не предоставляются. Архивная документация описывает финальные runtime, CLI, TUI, API, дашборд и интеграции только для справки.' },
+      footnote: { en: 'No new server credentials, onboarding, or commercial access are issued.', ru: 'Новые серверные учётные данные, онбординг и коммерческий доступ больше не выдаются.' },
     },
     includes: {
       badge: { en: 'What\'s included', ru: 'Что входит' },
@@ -48,12 +48,12 @@ export default {
       '3': { name: { en: 'Durable memory', ru: 'Долговечная память' }, d: { en: 'Hybrid vector + BM25 semantic memory, entity graph, and append-only knowledge that persists across sessions.', ru: 'Гибридная векторная + BM25 семантическая память, граф сущностей и знания, сохраняющиеся между сессиями.' } },
       '4': { name: { en: 'Governance & approvals', ru: 'Управление и одобрения' }, d: { en: 'Approval gates, policy hooks, secret scanning, and audit trails keep every side effect reviewable.', ru: 'Шлюзы одобрения, хуки политик, сканирование секретов и журналы аудита делают каждый побочный эффект проверяемым.' } },
       '5': { name: { en: 'Integrations', ru: 'Интеграции' }, d: { en: 'CRM push (amoCRM, Bitrix24, HubSpot), MCP, notifications (webhook, email, Telegram), and search backends.', ru: 'CRM-синхронизация (amoCRM, Bitrix24, HubSpot), MCP, уведомления (webhook, email, Telegram) и поисковые бэкенды.' } },
-      '6': { name: { en: 'Support', ru: 'Поддержка' }, d: { en: 'Server provisioning, configuration assistance, and ongoing operational support from the Fathom team.', ru: 'Предоставление сервера, помощь в настройке и постоянная поддержка от команды Fathom.' } },
+      '6': { name: { en: 'Support — historical', ru: 'Поддержка — исторически' }, d: { en: 'The final offer described provisioning, configuration assistance, and operational support; none of these are currently provided.', ru: 'Финальное предложение описывало provisioning, помощь в настройке и операционную поддержку; сейчас всё это не предоставляется.' } },
     },
     cta: {
-      title: { en: 'Ready to deploy workers for your team?', ru: 'Готовы развернуть воркеров для вашей команды?' },
-      sub: { en: 'Email us and we\'ll get you set up with a dedicated server environment.', ru: 'Напишите нам, и мы настроим для вас выделенную серверную среду.' },
-      access: { en: 'Request access →', ru: 'Запросить доступ →' },
+      title: { en: 'Archived pricing model', ru: 'Архивная ценовая модель' },
+      sub: { en: 'No new dedicated environments are provisioned; use this page only as a historical reference.', ru: 'Новые выделенные среды не предоставляются; используйте эту страницу только как историческую справку.' },
+      access: { en: 'View archived repository →', ru: 'Открыть архивный репозиторий →' },
       docs: { en: 'Read the docs', ru: 'Читать документацию' },
     },
   },

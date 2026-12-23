@@ -43,17 +43,17 @@ export default {
       },
     },
     cta: {
-      eyebrow: { en: 'Custom Enterprise Solutions', ru: 'Кастомные корпоративные решения' },
-      title: { en: 'Ready to automate high-leverage workflows?', ru: 'Готовы автоматизировать ключевые процессы?' },
-      sub: { en: 'Deploy dedicated autonomous workers on your own private infrastructure.', ru: 'Разверните выделенных автономных воркеров на вашей собственной инфраструктуре.' },
-      start: { en: 'Request Deployment Access →', ru: 'Запросить доступ к развёртыванию →' },
+      eyebrow: { en: 'Archived Enterprise Solutions', ru: 'Архивные корпоративные решения' },
+      title: { en: 'Historical workflow playbooks', ru: 'Исторические workflow-сценарии' },
+      sub: { en: 'These solution blueprints describe the final archived product concepts. No new deployment or access is offered.', ru: 'Эти сценарии описывают финальные архивные концепции продукта. Новое развёртывание и доступ не предлагаются.' },
+      start: { en: 'View archived documentation →', ru: 'Открыть архивную документацию →' },
       docs: { en: 'Read Documentation', ru: 'Читать документацию' },
     },
   },
   solutionsDetail: {
     breadcrumb: { en: 'Solutions', ru: 'Решения' },
     exploreAll: { en: 'Explore all solutions →', ru: 'Все решения →' },
-    requestAccess: { en: 'Request Dedicated Server Access →', ru: 'Запросить доступ к серверу →' },
+    requestAccess: { en: 'View archived documentation →', ru: 'Открыть архивную документацию →' },
     readWp: { en: 'Read 42-Page Whitepaper', ru: 'Читать 42-страничный документ' },
     b2b: {
       crumb: { en: 'Sales Outbound', ru: 'Исходящие продажи' },
@@ -94,7 +94,7 @@ export default {
       bannerEyebrow: { en: 'Agency Partnerships', ru: 'Партнёрство для агентств' },
       bannerTitle: { en: 'Scale Your Agency Capacity 10×', ru: 'Масштабируйте агентство в 10×' },
       bannerSub: { en: 'Deliver high-margin outbound, market research, and back-office automation to your clients without linear payroll expansion.', ru: 'Предоставляйте клиентам высокомаржинальные продажи, исследования рынка и автоматизацию бэк-офиса без раздувания штата.' },
-      bannerBtn: { en: 'Request Agency Partnership Access →', ru: 'Запросить партнёрский доступ для агентств →' },
+      bannerBtn: { en: 'View archived documentation →', ru: 'Открыть архивную документацию →' },
     },
     finance: {
       crumb: { en: 'Back-Office Finance', ru: 'Финансовый бэк-офис' },

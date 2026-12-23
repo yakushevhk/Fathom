@@ -371,7 +371,7 @@ export default {
       cta: {
         title: { en: 'Run a governed operation from start to finish', ru: 'Выполните управляемую операцию от начала до конца' },
         prev: { en: '← Memoring', ru: '← Memoring' },
-        auto: { en: 'Get started →', ru: 'Начать →' },
+        auto: { en: 'View archive →', ru: 'Открыть архив →' },
       },
     },
     coordinator: {

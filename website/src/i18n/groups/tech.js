@@ -227,9 +227,9 @@ export default {
       docs: { en: 'CLI reference', ru: 'Справка CLI' },
     },
     cta: {
-      title: { en: 'Try the TUI now', ru: 'Попробуйте TUI сейчас' },
-      sub: { en: 'Request access to a provisioned server and launch the interactive terminal.', ru: 'Запросите доступ к серверу и запускайте интерактивный терминал.' },
-      install: { en: 'Access guide', ru: 'Гайд по доступу' },
+      title: { en: 'Archived terminal interface', ru: 'Архивный терминальный интерфейс' },
+      sub: { en: 'Read the archived CLI and installation documentation as a historical reference; no new hosted access is provisioned.', ru: 'Читайте архивную документацию CLI и установки как историческую справку; новый hosted-доступ не предоставляется.' },
+      install: { en: 'Archived install guide', ru: 'Архивный гайд по установке' },
     },
   },
   profilesPage: {
@@ -341,8 +341,8 @@ export default {
       xlsx: { en: 'XLSX via rust_xlsxwriter, "Contacts" worksheet', ru: 'XLSX через rust_xlsxwriter, лист "Contacts"' },
     },
     cta: {
-      title: { en: 'Run your first research', ru: 'Запустите первое исследование' },
-      sub: { en: 'Request access to a provisioned server, configure the worker\'s tools and ask it to produce reviewable findings.', ru: 'Запросите доступ к серверу, настройте инструменты воркера и попросите его подготовить проверяемые результаты.' },
+      title: { en: 'Archived research workflow', ru: 'Архивный исследовательский сценарий' },
+      sub: { en: 'Read the archived documentation to understand how the worker produced reviewable findings; no new hosted access is provisioned.', ru: 'Читайте архивную документацию, чтобы понять, как воркер готовил проверяемые результаты; новый hosted-доступ не предоставляется.' },
       docs: { en: 'Outreach & leads docs', ru: 'Документация по аутричу' },
     },
   },
@@ -375,8 +375,8 @@ export default {
       sub: { en: 'The dashboard is served at GET /dashboard when you run fathom serve. No separate build step, no npm install, no CDN.', ru: 'Дашборд отдаётся по GET /dashboard при запуске fathom serve. Без отдельной сборки, без npm install, без CDN.' },
     },
     cta: {
-      title: { en: 'Try the dashboard', ru: 'Попробуйте дашборд' },
-      sub: { en: 'Install Fathom, start the server and open /dashboard in your browser.', ru: 'Установите Fathom, запустите сервер и откройте /dashboard в браузере.' },
+      title: { en: 'Archived dashboard reference', ru: 'Архивная справка по дашборду' },
+      sub: { en: 'Read the archived server and API documentation as a historical reference; no new hosted access is provisioned.', ru: 'Читайте архивную документацию по серверу и API как историческую справку; новый hosted-доступ не предоставляется.' },
       docs: { en: 'API reference', ru: 'API-справка' },
       playground: { en: 'Open the repository', ru: 'Открыть репозиторий' },
       playgroundNote: { en: 'Explore the full source: 13 crates, tools, apps, and documentation — all in one GitHub repository.', ru: 'Изучите исходный код: 13 крейтов, инструменты, приложения и документацию — всё в одном GitHub-репозитории.' },

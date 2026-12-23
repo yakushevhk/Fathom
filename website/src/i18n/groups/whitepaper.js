@@ -62,12 +62,12 @@ export default {
       r6a: { en: 'React 19 + Electron harness, per-bot models & permissions', ru: 'Стек React 19 + Electron, независимые модели и права ботов' },
     },
     banner: {
-      eyebrow: { en: 'Immediate Access', ru: 'Мгновенный доступ' },
-      title: { en: 'Download the Full PDF Master', ru: 'Скачать полный мастер-файл PDF' },
-      sub: { en: 'Get the full 42-page technical document including all 15 GPUI Metal Retina screenshots, security architecture schemas, and mathematical unit economic models.', ru: 'Получите полный 42-страничный технический документ со всеми 15 скриншотами GPUI Metal Retina, схемами безопасности и моделями юнит-экономики.' },
-      downloadBtn: { en: '⬇ Download Whitepaper (PDF, 7.6 MB)', ru: '⬇ Скачать Вайтпейпер (PDF, 7.6 МБ)' },
-      serverBtn: { en: 'Request Dedicated Server Access →', ru: 'Запросить доступ к серверу →' },
-      botBtn: { en: 'Explore Fathom Bot →', ru: 'Открыть Fathom Bot →' },
+      eyebrow: { en: 'Archived Document', ru: 'Архивный документ' },
+      title: { en: 'Download the Archived PDF Master', ru: 'Скачать архивный мастер-файл PDF' },
+      sub: { en: 'The 42-page technical document is retained as a historical artifact with the final architecture schemas, screenshots, and economic models. It is not a current commercial offer.', ru: '42-страничный технический документ сохранён как исторический артефакт с финальными схемами архитектуры, скриншотами и экономическими моделями. Это не актуальное коммерческое предложение.' },
+      downloadBtn: { en: '⬇ Download Archived Whitepaper (PDF)', ru: '⬇ Скачать архивный документ (PDF)' },
+      serverBtn: { en: 'View archived documentation →', ru: 'Открыть архивную документацию →' },
+      botBtn: { en: 'Explore archived Bot →', ru: 'Открыть архивный Bot →' },
     },
   },
 };

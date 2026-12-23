@@ -117,10 +117,10 @@ export default {
       },
     },
     cta: {
-      title: { en: 'Deploy Sovereign AI Workforce Today', ru: 'Разверните суверенный ИИ-воркфорс сегодня' },
+      title: { en: 'Archived Bot interface', ru: 'Архивный интерфейс Bot' },
       sub: {
-        en: 'Available as an on-premise binary, private cloud cluster, and local-first desktop application for macOS, Windows, and Linux.',
-        ru: 'Доступно в виде он-премиз бинарника, приватного облачного кластера и локального десктоп-клиента для macOS, Windows и Linux.' },
+        en: 'This page describes the final archived on-premise, private-cloud, and local-first desktop interface. It is retained as a historical reference.',
+        ru: 'Эта страница описывает финальный архивный on-premise, private-cloud и local-first desktop-интерфейс. Она сохранена как историческая справка.' },
       readme: { en: 'Read Bot Documentation →', ru: 'Документация Fathom Bot →' },
       code: { en: 'View Systems Whitepaper', ru: 'Изучить Белую книгу' },
     },

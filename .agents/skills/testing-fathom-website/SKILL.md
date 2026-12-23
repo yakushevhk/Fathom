@@ -13,7 +13,7 @@ description: How to run and browser-test the Fathom Astro marketing site static 
 
 - Rebuild: `cd website && export NVM_DIR="$HOME/.nvm" && . "$NVM_DIR/nvm.sh" && npm run build` — outputs to `website/dist/client/` (EN) with generated `website/dist/client/ru/` tree.
 - Serve: `cd website/dist/client && python3 -m http.server 8080`. Base URL `http://localhost:8080/`.
-- This is a **static** server — the serverless endpoint `POST /api/lead` returns 501/404; the lead form is expected to show its graceful error message ("Не удалось отправить форму…" on RU). That is correct behavior in this environment.
+- This is a **static** server — serverless endpoints are unavailable locally. In the archived site the lead form has been removed; deployed `/api/lead` returns HTTP 410 because new access requests are not accepted.
 
 ## Browser tips (Chrome for Testing on this box)
 

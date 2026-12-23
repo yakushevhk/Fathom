@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Archive policy
+    url: https://github.com/yakushevhk/Fathom/blob/main/ARCHIVE.md
+    about: Fathom is frozen, suspended, and renamed to O [Oxygen] Agent. Read the canonical archive policy before opening an issue.
+  - name: Archived repository
+    url: https://github.com/yakushevhk/Fathom
+    about: Browse the historical source snapshot. No active support or hosted access is provided.

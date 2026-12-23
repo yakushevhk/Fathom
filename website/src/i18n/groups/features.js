@@ -31,7 +31,7 @@ export default {
     cta: {
       tools: { en: 'Browse all tools', ru: 'Все инструменты' },
       benchmarks: { en: 'See benchmarks', ru: 'Смотреть бенчмарки' },
-      start: { en: 'Get started', ru: 'Начать' },
+      start: { en: 'View archive', ru: 'Открыть архив' },
     },
   },
   featuresResearch: {
@@ -86,7 +86,7 @@ export default {
     },
     cta: {
       title: { en: 'Start researching today', ru: 'Начните исследовать сегодня' },
-      start: { en: 'Get started →', ru: 'Начать →' },
+      start: { en: 'View archive →', ru: 'Открыть архив →' },
     },
   },
   featuresLeadgen: {
@@ -149,7 +149,7 @@ export default {
     },
     cta: {
       title: { en: 'Generate your first lead list', ru: 'Сформируйте свой первый список лидов' },
-      start: { en: 'Get started →', ru: 'Начать →' },
+      start: { en: 'View archive →', ru: 'Открыть архив →' },
     },
     audit: {
       eyebrow: { en: 'Live Deliverable', ru: 'Реальный результат работы' },
@@ -188,7 +188,7 @@ export default {
       title: { en: 'Push to pipeline, not spreadsheets', ru: 'В конвейер, а не в таблицы' },
       desc: { en: 'When a supported CRM adapter is configured, approved records can be synced with crm_id-aware deduplication; availability depends on deployment.', ru: 'При настройке поддерживаемого CRM-адаптера одобренные записи можно синхронизировать с дедупликацией по crm_id; доступность зависит от деплоя.' },
       approval: { en: 'Approval flow & ops', ru: 'Согласование и операции' },
-      start: { en: 'Get started', ru: 'Начать' },
+      start: { en: 'View archive', ru: 'Открыть архив' },
       csv: { en: 'Universal exports for any stack.', ru: 'Универсальный экспорт для любого стека.' },
       pdf: { en: 'Shareable reports with findings.', ru: 'Отчёты с результатами для совместного использования.' },
       webhook: { en: 'Notifications when batches finish.', ru: 'Уведомления по завершении пакетных задач.' },
@@ -196,7 +196,7 @@ export default {
     },
     cta: {
       title: { en: 'Automate your outreach', ru: 'Автоматизируйте обращения' },
-      start: { en: 'Get started →', ru: 'Начать →' },
+      start: { en: 'View archive →', ru: 'Открыть архив →' },
     },
   },
 };
